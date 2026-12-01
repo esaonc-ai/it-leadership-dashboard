@@ -208,16 +208,16 @@ WCS Engineering,F11,finish,source text / relative estimate,IT transfer completed
 WCS Engineering,F12,finish,source text / relative estimate,Target date TBD based on priority and available capacity
 WCS Engineering,F13,finish,source text / relative estimate,Coverage plan to be confirmed before January 2027
 WCS Engineering,F14,finish,source text / relative estimate,Broader preventive-maintenance cadence planned after peak season
-IT Compliance Program,F3,finish,TBD,"TBD - after auditor testing, issue resolution and final report"
-IT Compliance Program,F5,finish,TBD,TBD - after Johanson completes scope review
-IT Compliance Program,F6,finish,TBD,TBD - after evidence testing and exception closure
+IT Compliance Program,F3,finish,TBD,TBD - quality review status and projected issuance window due 02-Dec-2026
+IT Compliance Program,F5,finish,TBD,TBD - after quality review and final scope confirmation
+IT Compliance Program,F6,finish,TBD,TBD - after auditor testing and exception closure
 IT Compliance Program,F7,finish,TBD,TBD
 IT Compliance Program,F8,finish,TBD,"TBD - after pricing, readiness, and separate engagement approval"
 IT Compliance Program,F9,finish,TBD,TBD
 IT Compliance Program,F10,finish,TBD,TBD
 IT Compliance Program,F11,finish,TBD,TBD
 IT Compliance Program,F12,finish,TBD,TBD
-IT Compliance Program,F13,finish,TBD,"TBD - after testing, issue closure and final report"
+IT Compliance Program,F13,finish,TBD,"TBD - after quality review, testing, issue closure and final report"
 IT Compliance Program,F14,finish,TBD,TBD (3-4 weeks)
 IT Compliance Program,E15,start,TBD,TBD
 IT Compliance Program,F15,finish,TBD,TBD

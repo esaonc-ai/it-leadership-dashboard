@@ -1,0 +1,2 @@
+# Keep browser-downloaded CSV evidence byte-for-byte, including RFC 4180 CRLF.
+reports/22nov-2026/browser/*.csv -text -diff

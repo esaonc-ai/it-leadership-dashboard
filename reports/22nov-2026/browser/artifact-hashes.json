@@ -1,0 +1,82 @@
+{
+  "source_sha256_before": "445b34187ca62d920ea3055b44e7dfebef20a57a96efa5bf2d41d81788017a69",
+  "source_sha256_after": "445b34187ca62d920ea3055b44e7dfebef20a57a96efa5bf2d41d81788017a69",
+  "artifacts": [
+    {
+      "path": "/home/user/workspace/IT & Technology Project_Portfolios_2026_v1.0 (Week of 22Nov2026 PST).xlsx",
+      "bytes": 136973,
+      "sha256": "445b34187ca62d920ea3055b44e7dfebef20a57a96efa5bf2d41d81788017a69"
+    },
+    {
+      "path": "/home/user/workspace/it-leadership-dashboard/Weekly_Leadership_Source_Workbook.xlsx",
+      "bytes": 136973,
+      "sha256": "445b34187ca62d920ea3055b44e7dfebef20a57a96efa5bf2d41d81788017a69"
+    },
+    {
+      "path": "/home/user/workspace/it-leadership-dashboard/index.html",
+      "bytes": 545831,
+      "sha256": "3c566241a546a3c965c164c38e43002669433544ee0838d6bf49ee66747f6118"
+    },
+    {
+      "path": "/home/user/workspace/it-leadership-dashboard/reports/22nov-2026/browser/all-records.csv",
+      "bytes": 250314,
+      "sha256": "2a91913c79b6784dfec8d04a8235bb1a0281b8022ca06b5a3d361cbe53b9e5b0"
+    },
+    {
+      "path": "/home/user/workspace/it-leadership-dashboard/reports/22nov-2026/browser/dashboard.html",
+      "bytes": 684484,
+      "sha256": "81ec81d08f07f2930fd5b83a2e80a9c9bb77e394341474da28c72b88fd48fb11"
+    },
+    {
+      "path": "/home/user/workspace/it-leadership-dashboard/reports/22nov-2026/browser/empty-records.csv",
+      "bytes": 247,
+      "sha256": "0140a63ab5d1b128542a744162730c20061b7946cb1e8021622db706207de2c7"
+    },
+    {
+      "path": "/home/user/workspace/it-leadership-dashboard/reports/22nov-2026/browser/filtered-records.csv",
+      "bytes": 9448,
+      "sha256": "894e9b3b4393a5056337c1e8c0598cce88ac1398cdf6fa8377db75fbc9e7d007"
+    },
+    {
+      "path": "/home/user/workspace/it-leadership-dashboard/reports/22nov-2026/browser/mobile-records.csv",
+      "bytes": 250314,
+      "sha256": "2a91913c79b6784dfec8d04a8235bb1a0281b8022ca06b5a3d361cbe53b9e5b0"
+    },
+    {
+      "path": "/home/user/workspace/it-leadership-dashboard/reports/22nov-2026/browser/mobile-workbook.xlsx",
+      "bytes": 136973,
+      "sha256": "445b34187ca62d920ea3055b44e7dfebef20a57a96efa5bf2d41d81788017a69"
+    },
+    {
+      "path": "/home/user/workspace/it-leadership-dashboard/reports/22nov-2026/browser/offline-records.csv",
+      "bytes": 250314,
+      "sha256": "2a91913c79b6784dfec8d04a8235bb1a0281b8022ca06b5a3d361cbe53b9e5b0"
+    },
+    {
+      "path": "/home/user/workspace/it-leadership-dashboard/reports/22nov-2026/browser/offline-workbook.xlsx",
+      "bytes": 136973,
+      "sha256": "445b34187ca62d920ea3055b44e7dfebef20a57a96efa5bf2d41d81788017a69"
+    },
+    {
+      "path": "/home/user/workspace/it-leadership-dashboard/reports/22nov-2026/browser/page-snapshot.html",
+      "bytes": 684444,
+      "sha256": "a9c80d8420db25edf026ffd16b37150ce0188a7794828f3651f50bce803559da"
+    },
+    {
+      "path": "/home/user/workspace/it-leadership-dashboard/reports/22nov-2026/browser/public-workbook.xlsx",
+      "bytes": 136973,
+      "sha256": "445b34187ca62d920ea3055b44e7dfebef20a57a96efa5bf2d41d81788017a69"
+    },
+    {
+      "path": "/home/user/workspace/it-leadership-dashboard/reports/22nov-2026/browser/uploaded-dashboard.html",
+      "bytes": 684013,
+      "sha256": "08cb91b94ed2336ed9ad133d8ebb6220f82250fa876b9112c031e07d3ccbb573"
+    },
+    {
+      "path": "/home/user/workspace/it-leadership-dashboard/reports/22nov-2026/browser/uploaded-workbook.xlsx",
+      "bytes": 136973,
+      "sha256": "445b34187ca62d920ea3055b44e7dfebef20a57a96efa5bf2d41d81788017a69"
+    }
+  ],
+  "all_workbooks_byte_identical": true
+}

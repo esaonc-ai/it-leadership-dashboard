@@ -1,0 +1,618 @@
+{
+  "candidate": {
+    "path": "/home/user/workspace/IT & Technology Project_Portfolios_2026_v1.0 (Week of 22Nov2026 PST).xlsx",
+    "sha256": "445b34187ca62d920ea3055b44e7dfebef20a57a96efa5bf2d41d81788017a69",
+    "bytes": 136973
+  },
+  "workbooks": [
+    {
+      "path": "/home/user/workspace/IT & Technology Project_Portfolios_2026_v1.0 (Week of 22Nov2026 PST).xlsx",
+      "sha256": "445b34187ca62d920ea3055b44e7dfebef20a57a96efa5bf2d41d81788017a69",
+      "sheets": [
+        {
+          "name": "IT Security",
+          "dimensions": "A1:N15",
+          "headers": {
+            "A1": "#",
+            "B1": "Project / Workstream",
+            "C1": "Status",
+            "D1": "RAG Status",
+            "E1": "Start Date",
+            "F1": "Completion Date",
+            "G1": "% of Completion",
+            "H1": "Core Objective",
+            "I1": "Current Progress",
+            "J1": "Key Next Steps",
+            "K1": "Owners / Direct Responsible Individual",
+            "L1": "Key Risks / Blockers",
+            "M1": "Management Attention",
+            "N1": "Source / Notes"
+          },
+          "records": 14
+        },
+        {
+          "name": "Infrastructure & Cloud",
+          "dimensions": "A1:N101",
+          "headers": {
+            "A1": "#",
+            "B1": "Project / Workstream",
+            "C1": "Status",
+            "D1": "RAG Status",
+            "E1": "Start Date",
+            "F1": "Completion Date",
+            "G1": "% of Completion",
+            "H1": "Core Objective",
+            "I1": "Current Progress",
+            "J1": "Key Next Steps",
+            "K1": "Owners / Direct Responsible Individual",
+            "L1": "Key Risks / Blockers",
+            "M1": "Management Attention",
+            "N1": "Source / Notes"
+          },
+          "records": 98
+        },
+        {
+          "name": "IoT",
+          "dimensions": "A1:N8",
+          "headers": {
+            "A3": "#",
+            "B3": "Project / Workstream",
+            "C3": "Status",
+            "D3": "RAG Status",
+            "E3": "Start Date",
+            "F3": "Completion Date",
+            "G3": "% of Completion",
+            "H3": "Core Objective",
+            "I3": "Current Progress",
+            "J3": "Key Next Steps",
+            "K3": "Owner / Responsible",
+            "L3": "Key Risks / Blockers",
+            "M3": "Management Attention",
+            "N3": "Source / Notes"
+          },
+          "records": 5
+        },
+        {
+          "name": "R&D AI",
+          "dimensions": "A1:N11",
+          "headers": {
+            "A1": "#",
+            "B1": "Project / Workstream",
+            "C1": "Status",
+            "D1": "RAG Status",
+            "E1": "Start Date",
+            "F1": "Completion Date",
+            "G1": "% of Completion",
+            "H1": "Core Objective",
+            "I1": "Current Progress",
+            "J1": "Key Next Steps",
+            "K1": "Owners / Direct Responsible Individual",
+            "L1": "Key Risks / Blockers",
+            "M1": "Management Attention",
+            "N1": "Source / Notes"
+          },
+          "records": 10
+        },
+        {
+          "name": "WCS Engineering",
+          "dimensions": "A1:N14",
+          "headers": {
+            "A1": "#",
+            "B1": "Project / Workstream",
+            "C1": "Status",
+            "D1": "RAG Status",
+            "E1": "Start Date",
+            "F1": "Estimated Delivery Date",
+            "G1": "% of Completion",
+            "H1": "Core Objective",
+            "I1": "Current Progress",
+            "J1": "Key Next Steps",
+            "K1": "Owners / Direct Responsible Individual",
+            "L1": "Key Risks / Blockers",
+            "M1": "Management Attention",
+            "N1": "Source / Notes"
+          },
+          "records": 13
+        },
+        {
+          "name": "IT Compliance Program",
+          "dimensions": "A1:N18",
+          "headers": {
+            "A1": "#",
+            "B1": "Project / Workstream",
+            "C1": "Status",
+            "D1": "RAG Status",
+            "E1": "Start Date",
+            "F1": "Completion Date",
+            "G1": "% of Completion",
+            "H1": "Core Objective",
+            "I1": "Current Progress",
+            "J1": "Key Next Steps",
+            "K1": "Owners / Direct Responsible Individual",
+            "L1": "Key Risks / Blockers",
+            "M1": "Management Attention",
+            "N1": "Source / Notes"
+          },
+          "records": 17
+        },
+        {
+          "name": "UNIS.CO Email & Ticketing",
+          "dimensions": "A1:N17",
+          "headers": {
+            "A1": "#",
+            "B1": "Project / Workstream",
+            "C1": "Status",
+            "D1": "RAG Status",
+            "E1": "Start Date",
+            "F1": "Completion Date",
+            "G1": "% of Completion",
+            "H1": "Core Objective",
+            "I1": "Current Progress",
+            "J1": "Key Next Steps",
+            "K1": "Owners / Direct Responsible Individual",
+            "L1": "Key Risks / Blockers",
+            "M1": "Management Attention",
+            "N1": "Source / Notes"
+          },
+          "records": 16
+        },
+        {
+          "name": "UNIS ITEM- eHub integration",
+          "dimensions": "A1:N11",
+          "headers": {
+            "A1": "#",
+            "B1": "Project / Workstream",
+            "C1": "Status",
+            "D1": "RAG Status",
+            "E1": "Start Date",
+            "F1": "Completion Date",
+            "G1": "% of Completion",
+            "H1": "Core Objective",
+            "I1": "Current Progress",
+            "J1": "Key Next Steps",
+            "K1": "Owners / Direct Responsible Individual",
+            "L1": "Key Risks / Blockers",
+            "M1": "Management Attention",
+            "N1": "Source / Notes"
+          },
+          "records": 10
+        },
+        {
+          "name": "Samba-Sharepoint Migration",
+          "dimensions": "A1:N13",
+          "headers": {
+            "A1": "#",
+            "B1": "Project / Workstream",
+            "C1": "Status",
+            "D1": "RAG Status",
+            "E1": "Start Date",
+            "F1": "Estimated Delivery Date",
+            "G1": "% of Completion",
+            "H1": "Core Objective",
+            "I1": "Current Progress",
+            "J1": "Key Next Steps",
+            "K1": "Owners / Direct Responsible Individual",
+            "L1": "Key Risks / Blockers",
+            "M1": "Management Attention",
+            "N1": "Source / Notes"
+          },
+          "records": 12
+        }
+      ]
+    },
+    {
+      "path": "/home/user/workspace/it-leadership-dashboard/Weekly_Leadership_Source_Workbook.xlsx",
+      "sha256": "d6390cb656cede291c142822e01f88da43b817923332d602749487e00e1ee15f",
+      "sheets": [
+        {
+          "name": "IT Security",
+          "dimensions": "A1:N15",
+          "headers": {
+            "A1": "#",
+            "B1": "Project / Workstream",
+            "C1": "Status",
+            "D1": "RAG Status",
+            "E1": "Start Date",
+            "F1": "Completion Date",
+            "G1": "% of Completion",
+            "H1": "Core Objective",
+            "I1": "Current Progress",
+            "J1": "Key Next Steps",
+            "K1": "Owners / Direct Responsible Individual",
+            "L1": "Key Risks / Blockers",
+            "M1": "Management Attention",
+            "N1": "Source / Notes"
+          },
+          "records": 14
+        },
+        {
+          "name": "Infrastructure & Cloud",
+          "dimensions": "A1:N101",
+          "headers": {
+            "A1": "#",
+            "B1": "Project / Workstream",
+            "C1": "Status",
+            "D1": "RAG Status",
+            "E1": "Start Date",
+            "F1": "Completion Date",
+            "G1": "% of Completion",
+            "H1": "Core Objective",
+            "I1": "Current Progress",
+            "J1": "Key Next Steps",
+            "K1": "Owners / Direct Responsible Individual",
+            "L1": "Key Risks / Blockers",
+            "M1": "Management Attention",
+            "N1": "Source / Notes"
+          },
+          "records": 98
+        },
+        {
+          "name": "IoT",
+          "dimensions": "A1:N8",
+          "headers": {
+            "A3": "#",
+            "B3": "Project / Workstream",
+            "C3": "Status",
+            "D3": "RAG Status",
+            "E3": "Start Date",
+            "F3": "Completion Date",
+            "G3": "% of Completion",
+            "H3": "Core Objective",
+            "I3": "Current Progress",
+            "J3": "Key Next Steps",
+            "K3": "Owner / Responsible",
+            "L3": "Key Risks / Blockers",
+            "M3": "Management Attention",
+            "N3": "Source / Notes"
+          },
+          "records": 5
+        },
+        {
+          "name": "R&D AI",
+          "dimensions": "A1:N11",
+          "headers": {
+            "A1": "#",
+            "B1": "Project / Workstream",
+            "C1": "Status",
+            "D1": "RAG Status",
+            "E1": "Start Date",
+            "F1": "Completion Date",
+            "G1": "% of Completion",
+            "H1": "Core Objective",
+            "I1": "Current Progress",
+            "J1": "Key Next Steps",
+            "K1": "Owners / Direct Responsible Individual",
+            "L1": "Key Risks / Blockers",
+            "M1": "Management Attention",
+            "N1": "Source / Notes"
+          },
+          "records": 10
+        },
+        {
+          "name": "WCS Engineering",
+          "dimensions": "A1:N14",
+          "headers": {
+            "A1": "#",
+            "B1": "Project / Workstream",
+            "C1": "Status",
+            "D1": "RAG Status",
+            "E1": "Start Date",
+            "F1": "Estimated Delivery Date",
+            "G1": "% of Completion",
+            "H1": "Core Objective",
+            "I1": "Current Progress",
+            "J1": "Key Next Steps",
+            "K1": "Owners / Direct Responsible Individual",
+            "L1": "Key Risks / Blockers",
+            "M1": "Management Attention",
+            "N1": "Source / Notes"
+          },
+          "records": 13
+        },
+        {
+          "name": "IT Compliance Program",
+          "dimensions": "A1:N18",
+          "headers": {
+            "A1": "#",
+            "B1": "Project / Workstream",
+            "C1": "Status",
+            "D1": "RAG Status",
+            "E1": "Start Date",
+            "F1": "Completion Date",
+            "G1": "% of Completion",
+            "H1": "Core Objective",
+            "I1": "Current Progress",
+            "J1": "Key Next Steps",
+            "K1": "Owners / Direct Responsible Individual",
+            "L1": "Key Risks / Blockers",
+            "M1": "Management Attention",
+            "N1": "Source / Notes"
+          },
+          "records": 17
+        },
+        {
+          "name": "UNIS.CO Email & Ticketing",
+          "dimensions": "A1:N17",
+          "headers": {
+            "A1": "#",
+            "B1": "Project / Workstream",
+            "C1": "Status",
+            "D1": "RAG Status",
+            "E1": "Start Date",
+            "F1": "Completion Date",
+            "G1": "% of Completion",
+            "H1": "Core Objective",
+            "I1": "Current Progress",
+            "J1": "Key Next Steps",
+            "K1": "Owners / Direct Responsible Individual",
+            "L1": "Key Risks / Blockers",
+            "M1": "Management Attention",
+            "N1": "Source / Notes"
+          },
+          "records": 16
+        },
+        {
+          "name": "UNIS ITEM- eHub integration",
+          "dimensions": "A1:N11",
+          "headers": {
+            "A1": "#",
+            "B1": "Project / Workstream",
+            "C1": "Status",
+            "D1": "RAG Status",
+            "E1": "Start Date",
+            "F1": "Completion Date",
+            "G1": "% of Completion",
+            "H1": "Core Objective",
+            "I1": "Current Progress",
+            "J1": "Key Next Steps",
+            "K1": "Owners / Direct Responsible Individual",
+            "L1": "Key Risks / Blockers",
+            "M1": "Management Attention",
+            "N1": "Source / Notes"
+          },
+          "records": 10
+        },
+        {
+          "name": "Samba-Sharepoint Migration",
+          "dimensions": "A1:N13",
+          "headers": {
+            "A1": "#",
+            "B1": "Project / Workstream",
+            "C1": "Status",
+            "D1": "RAG Status",
+            "E1": "Start Date",
+            "F1": "Estimated Delivery Date",
+            "G1": "% of Completion",
+            "H1": "Core Objective",
+            "I1": "Current Progress",
+            "J1": "Key Next Steps",
+            "K1": "Owners / Direct Responsible Individual",
+            "L1": "Key Risks / Blockers",
+            "M1": "Management Attention",
+            "N1": "Source / Notes"
+          },
+          "records": 12
+        }
+      ]
+    },
+    {
+      "path": "/home/user/workspace/item-portfolio/Weekly_Leadership_Source_Workbook.xlsx",
+      "sha256": "d6390cb656cede291c142822e01f88da43b817923332d602749487e00e1ee15f",
+      "sheets": [
+        {
+          "name": "IT Security",
+          "dimensions": "A1:N15",
+          "headers": {
+            "A1": "#",
+            "B1": "Project / Workstream",
+            "C1": "Status",
+            "D1": "RAG Status",
+            "E1": "Start Date",
+            "F1": "Completion Date",
+            "G1": "% of Completion",
+            "H1": "Core Objective",
+            "I1": "Current Progress",
+            "J1": "Key Next Steps",
+            "K1": "Owners / Direct Responsible Individual",
+            "L1": "Key Risks / Blockers",
+            "M1": "Management Attention",
+            "N1": "Source / Notes"
+          },
+          "records": 14
+        },
+        {
+          "name": "Infrastructure & Cloud",
+          "dimensions": "A1:N101",
+          "headers": {
+            "A1": "#",
+            "B1": "Project / Workstream",
+            "C1": "Status",
+            "D1": "RAG Status",
+            "E1": "Start Date",
+            "F1": "Completion Date",
+            "G1": "% of Completion",
+            "H1": "Core Objective",
+            "I1": "Current Progress",
+            "J1": "Key Next Steps",
+            "K1": "Owners / Direct Responsible Individual",
+            "L1": "Key Risks / Blockers",
+            "M1": "Management Attention",
+            "N1": "Source / Notes"
+          },
+          "records": 98
+        },
+        {
+          "name": "IoT",
+          "dimensions": "A1:N8",
+          "headers": {
+            "A3": "#",
+            "B3": "Project / Workstream",
+            "C3": "Status",
+            "D3": "RAG Status",
+            "E3": "Start Date",
+            "F3": "Completion Date",
+            "G3": "% of Completion",
+            "H3": "Core Objective",
+            "I3": "Current Progress",
+            "J3": "Key Next Steps",
+            "K3": "Owner / Responsible",
+            "L3": "Key Risks / Blockers",
+            "M3": "Management Attention",
+            "N3": "Source / Notes"
+          },
+          "records": 5
+        },
+        {
+          "name": "R&D AI",
+          "dimensions": "A1:N11",
+          "headers": {
+            "A1": "#",
+            "B1": "Project / Workstream",
+            "C1": "Status",
+            "D1": "RAG Status",
+            "E1": "Start Date",
+            "F1": "Completion Date",
+            "G1": "% of Completion",
+            "H1": "Core Objective",
+            "I1": "Current Progress",
+            "J1": "Key Next Steps",
+            "K1": "Owners / Direct Responsible Individual",
+            "L1": "Key Risks / Blockers",
+            "M1": "Management Attention",
+            "N1": "Source / Notes"
+          },
+          "records": 10
+        },
+        {
+          "name": "WCS Engineering",
+          "dimensions": "A1:N14",
+          "headers": {
+            "A1": "#",
+            "B1": "Project / Workstream",
+            "C1": "Status",
+            "D1": "RAG Status",
+            "E1": "Start Date",
+            "F1": "Estimated Delivery Date",
+            "G1": "% of Completion",
+            "H1": "Core Objective",
+            "I1": "Current Progress",
+            "J1": "Key Next Steps",
+            "K1": "Owners / Direct Responsible Individual",
+            "L1": "Key Risks / Blockers",
+            "M1": "Management Attention",
+            "N1": "Source / Notes"
+          },
+          "records": 13
+        },
+        {
+          "name": "IT Compliance Program",
+          "dimensions": "A1:N18",
+          "headers": {
+            "A1": "#",
+            "B1": "Project / Workstream",
+            "C1": "Status",
+            "D1": "RAG Status",
+            "E1": "Start Date",
+            "F1": "Completion Date",
+            "G1": "% of Completion",
+            "H1": "Core Objective",
+            "I1": "Current Progress",
+            "J1": "Key Next Steps",
+            "K1": "Owners / Direct Responsible Individual",
+            "L1": "Key Risks / Blockers",
+            "M1": "Management Attention",
+            "N1": "Source / Notes"
+          },
+          "records": 17
+        },
+        {
+          "name": "UNIS.CO Email & Ticketing",
+          "dimensions": "A1:N17",
+          "headers": {
+            "A1": "#",
+            "B1": "Project / Workstream",
+            "C1": "Status",
+            "D1": "RAG Status",
+            "E1": "Start Date",
+            "F1": "Completion Date",
+            "G1": "% of Completion",
+            "H1": "Core Objective",
+            "I1": "Current Progress",
+            "J1": "Key Next Steps",
+            "K1": "Owners / Direct Responsible Individual",
+            "L1": "Key Risks / Blockers",
+            "M1": "Management Attention",
+            "N1": "Source / Notes"
+          },
+          "records": 16
+        },
+        {
+          "name": "UNIS ITEM- eHub integration",
+          "dimensions": "A1:N11",
+          "headers": {
+            "A1": "#",
+            "B1": "Project / Workstream",
+            "C1": "Status",
+            "D1": "RAG Status",
+            "E1": "Start Date",
+            "F1": "Completion Date",
+            "G1": "% of Completion",
+            "H1": "Core Objective",
+            "I1": "Current Progress",
+            "J1": "Key Next Steps",
+            "K1": "Owners / Direct Responsible Individual",
+            "L1": "Key Risks / Blockers",
+            "M1": "Management Attention",
+            "N1": "Source / Notes"
+          },
+          "records": 10
+        },
+        {
+          "name": "Samba-Sharepoint Migration",
+          "dimensions": "A1:N13",
+          "headers": {
+            "A1": "#",
+            "B1": "Project / Workstream",
+            "C1": "Status",
+            "D1": "RAG Status",
+            "E1": "Start Date",
+            "F1": "Estimated Delivery Date",
+            "G1": "% of Completion",
+            "H1": "Core Objective",
+            "I1": "Current Progress",
+            "J1": "Key Next Steps",
+            "K1": "Owners / Direct Responsible Individual",
+            "L1": "Key Risks / Blockers",
+            "M1": "Management Attention",
+            "N1": "Source / Notes"
+          },
+          "records": 12
+        }
+      ]
+    }
+  ],
+  "live": [
+    {
+      "site": "github",
+      "url": "https://esaonc-ai.github.io/it-leadership-dashboard/",
+      "status": 200,
+      "sha256": "c0109f2de8f56307d06e07744cb4223b56642ede673b2410abace59f6583a5b6",
+      "reportDate": "2026-11-15",
+      "sourceName": "IT & Technology Project_Portfolios_2026_v1.0 (Week of 15Nov2026 PST).xlsx",
+      "embeddedWorkbookSha256": "d6390cb656cede291c142822e01f88da43b817923332d602749487e00e1ee15f",
+      "embeddedWorkbookBytes": 140112,
+      "directWorkbookStatus": 200,
+      "directWorkbookSha256": "d6390cb656cede291c142822e01f88da43b817923332d602749487e00e1ee15f"
+    },
+    {
+      "site": "item",
+      "url": "https://it-program-dashboard-22eaf4.apps.itemonline.co",
+      "status": 200,
+      "sha256": "580ae34540c004b4e416e52afb3125745b9fcd829abadec608a547108b72f57e",
+      "reportDate": "2026-11-15",
+      "sourceName": "IT & Technology Project_Portfolios_2026_v1.0 (Week of 15Nov2026 PST).xlsx",
+      "embeddedWorkbookSha256": "d6390cb656cede291c142822e01f88da43b817923332d602749487e00e1ee15f",
+      "embeddedWorkbookBytes": 140112
+    }
+  ]
+}

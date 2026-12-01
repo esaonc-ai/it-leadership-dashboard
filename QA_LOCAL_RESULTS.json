@@ -1,19 +1,19 @@
 {
   "url": "http://127.0.0.1:4174/",
-  "reportDate": "2026-11-15",
-  "sourceFile": "IT & Technology Project_Portfolios_2026_v1.0 (Week of 15Nov2026 PST).xlsx",
-  "sourceSha256": "d6390cb656cede291c142822e01f88da43b817923332d602749487e00e1ee15f",
+  "reportDate": "2026-11-22",
+  "sourceFile": "IT & Technology Project_Portfolios_2026_v1.0 (Week of 22Nov2026 PST).xlsx",
+  "sourceSha256": "445b34187ca62d920ea3055b44e7dfebef20a57a96efa5bf2d41d81788017a69",
   "dashboardTitle": "IT & Technology Program Leadership Dashboard",
   "dashboardDownloadFilename": "IT & Technology Program Leadership Dashboard_Weekly.html",
   "records": 195,
   "rags": {
-    "Green": 90,
-    "Amber": 105
+    "Green": 91,
+    "Amber": 104
   },
   "teamRags": {
     "IT Compliance Program": {
-      "Amber": 13,
-      "Green": 4
+      "Green": 4,
+      "Amber": 13
     },
     "IT Security": {
       "Green": 12,
@@ -40,8 +40,8 @@
       "Green": 16
     },
     "WCS Engineering": {
-      "Green": 5,
-      "Amber": 8
+      "Green": 6,
+      "Amber": 7
     }
   },
   "teamRagCombinations": [
@@ -114,13 +114,13 @@
       "team": "",
       "rag": "Amber",
       "available": true,
-      "records": 105
+      "records": 104
     },
     {
       "team": "",
       "rag": "Green",
       "available": true,
-      "records": 90
+      "records": 91
     },
     {
       "team": "",
@@ -330,13 +330,13 @@
       "team": "WCS Engineering",
       "rag": "Amber",
       "available": true,
-      "records": 8
+      "records": 7
     },
     {
       "team": "WCS Engineering",
       "rag": "Green",
       "available": true,
-      "records": 5
+      "records": 6
     },
     {
       "team": "WCS Engineering",
@@ -362,7 +362,7 @@
     "1440x1000",
     "390x844"
   ],
-  "passedAssertions": 45621,
+  "passedAssertions": 45605,
   "browserErrors": [],
   "failedRequests": [],
   "offlineDashboard": "PASS",

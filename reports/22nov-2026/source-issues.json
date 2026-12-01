@@ -1,0 +1,3099 @@
+{
+  "sourceFile": "IT & Technology Project_Portfolios_2026_v1.0 (Week of 22Nov2026 PST).xlsx",
+  "sourceSha256Before": "445b34187ca62d920ea3055b44e7dfebef20a57a96efa5bf2d41d81788017a69",
+  "sourceSha256After": "445b34187ca62d920ea3055b44e7dfebef20a57a96efa5bf2d41d81788017a69",
+  "records": 195,
+  "rags": {
+    "Green": 91,
+    "Amber": 104
+  },
+  "findings": [
+    {
+      "category": "RAG versus management directive",
+      "summary": "D2 is Green; M2 directs Amber. Preserve both for owner reconciliation.",
+      "cells": {
+        "IT Security!B2": {
+          "value": "PCI Payment Data Environment",
+          "cachedValue": "PCI Payment Data Environment"
+        },
+        "IT Security!D2": {
+          "value": "Green",
+          "cachedValue": "Green"
+        },
+        "IT Security!G2": {
+          "value": "1",
+          "cachedValue": "1"
+        },
+        "IT Security!M2": {
+          "value": "Maintain Amber at 30% until the payment-data flow, in-scope systems, storage, encryption and logging evidence are validated.",
+          "cachedValue": "Maintain Amber at 30% until the payment-data flow, in-scope systems, storage, encryption and logging evidence are validated."
+        },
+        "IT Security!N2": {
+          "value": "Email chain, 05\u201316 Nov 2026 (latest 16 Nov); see Evidence & Review; baseline 30% retained for scope review only; no revised scope percentage supplied. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026.",
+          "cachedValue": "Email chain, 05\u201316 Nov 2026 (latest 16 Nov); see Evidence & Review; baseline 30% retained for scope review only; no revised scope percentage supplied. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026."
+        }
+      }
+    },
+    {
+      "category": "Completion versus management directive",
+      "summary": "G2 is 100%; M2 retains 30%. No correction inferred.",
+      "cells": {
+        "IT Security!G2": {
+          "value": "1",
+          "cachedValue": "1"
+        },
+        "IT Security!I2": {
+          "value": "Card data remains within the payment gateway front-end/back-end per the quoted 05-Nov update. ATSEC has reviewed the SAQ-D technical sections; approved data-flow diagrams, storage and logging validation are not supplied.",
+          "cachedValue": "Card data remains within the payment gateway front-end/back-end per the quoted 05-Nov update. ATSEC has reviewed the SAQ-D technical sections; approved data-flow diagrams, storage and logging validation are not supplied."
+        },
+        "IT Security!M2": {
+          "value": "Maintain Amber at 30% until the payment-data flow, in-scope systems, storage, encryption and logging evidence are validated.",
+          "cachedValue": "Maintain Amber at 30% until the payment-data flow, in-scope systems, storage, encryption and logging evidence are validated."
+        },
+        "IT Security!N2": {
+          "value": "Email chain, 05\u201316 Nov 2026 (latest 16 Nov); see Evidence & Review; baseline 30% retained for scope review only; no revised scope percentage supplied. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026.",
+          "cachedValue": "Email chain, 05\u201316 Nov 2026 (latest 16 Nov); see Evidence & Review; baseline 30% retained for scope review only; no revised scope percentage supplied. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026."
+        }
+      }
+    },
+    {
+      "category": "RAG versus management directive",
+      "summary": "D5 is Green; M5 directs Amber. Preserve both for owner reconciliation.",
+      "cells": {
+        "IT Security!B5": {
+          "value": "Security Awareness & Incident Response",
+          "cachedValue": "Security Awareness & Incident Response"
+        },
+        "IT Security!D5": {
+          "value": "Green",
+          "cachedValue": "Green"
+        },
+        "IT Security!G5": {
+          "value": "0.6",
+          "cachedValue": "0.6"
+        },
+        "IT Security!M5": {
+          "value": "Maintain Amber at 60%. Require training records, phishing-simulation results and incident-response drill evidence before closure.",
+          "cachedValue": "Maintain Amber at 60%. Require training records, phishing-simulation results and incident-response drill evidence before closure."
+        },
+        "IT Security!N5": {
+          "value": "Uploaded IT_Project_Roadmap_2026.xlsx; baseline supplied 06-Nov-2026; no newer completion evidence supplied for this workstream. Original 100% not validated against narrative; replacement numeric percentage not supplied. Amber is reviewer assessment, not an owner-confirmed RAG update. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026.",
+          "cachedValue": "Uploaded IT_Project_Roadmap_2026.xlsx; baseline supplied 06-Nov-2026; no newer completion evidence supplied for this workstream. Original 100% not validated against narrative; replacement numeric percentage not supplied. Amber is reviewer assessment, not an owner-confirmed RAG update. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026."
+        }
+      }
+    },
+    {
+      "category": "RAG versus management directive",
+      "summary": "D6 is Green; M6 directs Amber. Preserve both for owner reconciliation.",
+      "cells": {
+        "IT Security!B6": {
+          "value": "Network MFA Rollout",
+          "cachedValue": "Network MFA Rollout"
+        },
+        "IT Security!D6": {
+          "value": "Green",
+          "cachedValue": "Green"
+        },
+        "IT Security!G6": {
+          "value": "0.9",
+          "cachedValue": "0.9"
+        },
+        "IT Security!M6": {
+          "value": "Maintain Amber at 90% until the administrator MFA method, rollout date and closure evidence are confirmed.",
+          "cachedValue": "Maintain Amber at 90% until the administrator MFA method, rollout date and closure evidence are confirmed."
+        },
+        "IT Security!N6": {
+          "value": "IT Network Team Meeting Notes, 11-Sep-2026 PST; baseline supplied 06-Nov-2026; no newer completion evidence supplied for this workstream. Baseline 90% retained, not independently remeasured; Amber is reviewer assessment due to unresolved administrator MFA design. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026.",
+          "cachedValue": "IT Network Team Meeting Notes, 11-Sep-2026 PST; baseline supplied 06-Nov-2026; no newer completion evidence supplied for this workstream. Baseline 90% retained, not independently remeasured; Amber is reviewer assessment due to unresolved administrator MFA design. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026."
+        }
+      }
+    },
+    {
+      "category": "RAG versus management directive",
+      "summary": "D7 is Green; M7 directs Amber. Preserve both for owner reconciliation.",
+      "cells": {
+        "IT Security!B7": {
+          "value": "Ticket 23527 Monitoring Access Review",
+          "cachedValue": "Ticket 23527 Monitoring Access Review"
+        },
+        "IT Security!D7": {
+          "value": "Green",
+          "cachedValue": "Green"
+        },
+        "IT Security!G7": {
+          "value": "0.85",
+          "cachedValue": "0.85"
+        },
+        "IT Security!M7": {
+          "value": "Maintain Amber at 85%. Require the approved access matrix and group-restricted authorization evidence before closure.",
+          "cachedValue": "Maintain Amber at 85%. Require the approved access matrix and group-restricted authorization evidence before closure."
+        },
+        "IT Security!N7": {
+          "value": "IT Network Team Meeting Notes, 11-Sep-2026 PST; Ticket 23527; baseline supplied 06-Nov-2026; no newer completion evidence supplied for this workstream. Original 100% not validated against narrative; replacement numeric percentage not supplied. Amber is reviewer assessment, not an owner-confirmed RAG update. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026.",
+          "cachedValue": "IT Network Team Meeting Notes, 11-Sep-2026 PST; Ticket 23527; baseline supplied 06-Nov-2026; no newer completion evidence supplied for this workstream. Original 100% not validated against narrative; replacement numeric percentage not supplied. Amber is reviewer assessment, not an owner-confirmed RAG update. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026."
+        }
+      }
+    },
+    {
+      "category": "RAG versus management directive",
+      "summary": "D8 is Green; M8 directs Amber. Preserve both for owner reconciliation.",
+      "cells": {
+        "IT Security!B8": {
+          "value": "Windows 10 Security Remediation",
+          "cachedValue": "Windows 10 Security Remediation"
+        },
+        "IT Security!D8": {
+          "value": "Green",
+          "cachedValue": "Green"
+        },
+        "IT Security!G8": {
+          "value": "0.2",
+          "cachedValue": "0.2"
+        },
+        "IT Security!M8": {
+          "value": "Maintain Amber at 20%. Approve a risk-ranked inventory and phased upgrade or replacement plan before increasing completion.",
+          "cachedValue": "Maintain Amber at 20%. Approve a risk-ranked inventory and phased upgrade or replacement plan before increasing completion."
+        },
+        "IT Security!N8": {
+          "value": "IT Network Team Meeting Notes, 11-Sep-2026 PST; baseline supplied 06-Nov-2026; no newer completion evidence supplied for this workstream. Original 100% not validated against narrative; replacement numeric percentage not supplied. Amber is reviewer assessment, not an owner-confirmed RAG update. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026.",
+          "cachedValue": "IT Network Team Meeting Notes, 11-Sep-2026 PST; baseline supplied 06-Nov-2026; no newer completion evidence supplied for this workstream. Original 100% not validated against narrative; replacement numeric percentage not supplied. Amber is reviewer assessment, not an owner-confirmed RAG update. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026."
+        }
+      }
+    },
+    {
+      "category": "RAG versus management directive",
+      "summary": "D9 is Green; M9 directs Amber. Preserve both for owner reconciliation.",
+      "cells": {
+        "IT Security!B9": {
+          "value": "Dedicated Teams Room PC Security",
+          "cachedValue": "Dedicated Teams Room PC Security"
+        },
+        "IT Security!D9": {
+          "value": "Green",
+          "cachedValue": "Green"
+        },
+        "IT Security!G9": {
+          "value": "0.7",
+          "cachedValue": "0.7"
+        },
+        "IT Security!M9": {
+          "value": "Maintain Amber at 70%. Require a dedicated licensed identity, endpoint controls and accountable ownership before closure.",
+          "cachedValue": "Maintain Amber at 70%. Require a dedicated licensed identity, endpoint controls and accountable ownership before closure."
+        },
+        "IT Security!N9": {
+          "value": "IT Network Team Meeting Notes, 11-Sep-2026 PST; baseline supplied 06-Nov-2026; no newer completion evidence supplied for this workstream. Original 100% not validated against narrative; replacement numeric percentage not supplied. Amber is reviewer assessment, not an owner-confirmed RAG update. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026.",
+          "cachedValue": "IT Network Team Meeting Notes, 11-Sep-2026 PST; baseline supplied 06-Nov-2026; no newer completion evidence supplied for this workstream. Original 100% not validated against narrative; replacement numeric percentage not supplied. Amber is reviewer assessment, not an owner-confirmed RAG update. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026."
+        }
+      }
+    },
+    {
+      "category": "RAG versus management directive",
+      "summary": "D10 is Green; M10 directs Amber. Preserve both for owner reconciliation.",
+      "cells": {
+        "IT Security!B10": {
+          "value": "Amazon SP-PII Security Certification 2026",
+          "cachedValue": "Amazon SP-PII Security Certification 2026"
+        },
+        "IT Security!D10": {
+          "value": "Green",
+          "cachedValue": "Green"
+        },
+        "IT Security!G10": {
+          "value": "0.95",
+          "cachedValue": "0.95"
+        },
+        "IT Security!M10": {
+          "value": "Maintain Amber at 95%. Move to 100% only after final reviewer acceptance and evidence retention are confirmed.",
+          "cachedValue": "Maintain Amber at 95%. Move to 100% only after final reviewer acceptance and evidence retention are confirmed."
+        },
+        "IT Security!N10": {
+          "value": "IT Network Team Meeting Notes, 11-Sep-2026 PST; submission update 14-Sep-2026; baseline supplied 06-Nov-2026. Completion is assessed at 95% because 138/138 tasks were submitted, while final reviewer acceptance remains pending.",
+          "cachedValue": "IT Network Team Meeting Notes, 11-Sep-2026 PST; submission update 14-Sep-2026; baseline supplied 06-Nov-2026. Completion is assessed at 95% because 138/138 tasks were submitted, while final reviewer acceptance remains pending."
+        }
+      }
+    },
+    {
+      "category": "RAG versus management directive",
+      "summary": "D11 is Green; M11 directs Amber. Preserve both for owner reconciliation.",
+      "cells": {
+        "IT Security!B11": {
+          "value": "PCI DSS v4.0.1 \u2014 SAQ-D & Linker Delivery",
+          "cachedValue": "PCI DSS v4.0.1 \u2014 SAQ-D & Linker Delivery"
+        },
+        "IT Security!D11": {
+          "value": "Green",
+          "cachedValue": "Green"
+        },
+        "IT Security!G11": {
+          "value": "0.9",
+          "cachedValue": "0.9"
+        },
+        "IT Security!M11": {
+          "value": "Maintain Amber at 90%. Confirm merchant data, authorized Part 3b signer, ATSEC Part 3c signature and release ownership before delivery.",
+          "cachedValue": "Maintain Amber at 90%. Confirm merchant data, authorized Part 3b signer, ATSEC Part 3c signature and release ownership before delivery."
+        },
+        "IT Security!N11": {
+          "value": "Email chain, 05\u201316 Nov 2026 (latest 16 Nov); see Evidence & Review; embedded Part 1a, Part 3b and Part 3c images. No numeric SAQ-D completion percentage supplied; review completion is not signed-release completion. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026.",
+          "cachedValue": "Email chain, 05\u201316 Nov 2026 (latest 16 Nov); see Evidence & Review; embedded Part 1a, Part 3b and Part 3c images. No numeric SAQ-D completion percentage supplied; review completion is not signed-release completion. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026."
+        }
+      }
+    },
+    {
+      "category": "RAG versus management directive",
+      "summary": "D12 is Green; M12 directs Amber. Preserve both for owner reconciliation.",
+      "cells": {
+        "IT Security!B12": {
+          "value": "PCI DSS v4.0.1 \u2014 Vanta Controls",
+          "cachedValue": "PCI DSS v4.0.1 \u2014 Vanta Controls"
+        },
+        "IT Security!D12": {
+          "value": "Green",
+          "cachedValue": "Green"
+        },
+        "IT Security!G12": {
+          "value": "0.59",
+          "cachedValue": "0.59"
+        },
+        "IT Security!M12": {
+          "value": "Maintain Amber at 59%. Require a risk-ranked task plan with accountable owners, due dates and evidence before improving completion.",
+          "cachedValue": "Maintain Amber at 59%. Require a risk-ranked task plan with accountable owners, due dates and evidence before improving completion."
+        },
+        "IT Security!N12": {
+          "value": "Email chain, 05\u201316 Nov 2026 (latest 16 Nov); see Evidence & Review; 59% from 05/06-Nov update; ~110 remaining from 09-Nov. Do not calculate a new percentage from an approximate task count or treat 95% as current. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026.",
+          "cachedValue": "Email chain, 05\u201316 Nov 2026 (latest 16 Nov); see Evidence & Review; 59% from 05/06-Nov update; ~110 remaining from 09-Nov. Do not calculate a new percentage from an approximate task count or treat 95% as current. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026."
+        }
+      }
+    },
+    {
+      "category": "RAG versus management directive",
+      "summary": "D13 is Green; M13 directs Amber. Preserve both for owner reconciliation.",
+      "cells": {
+        "IT Security!B13": {
+          "value": "PCI DSS \u2014 Quarterly ASV Evidence",
+          "cachedValue": "PCI DSS \u2014 Quarterly ASV Evidence"
+        },
+        "IT Security!D13": {
+          "value": "Green",
+          "cachedValue": "Green"
+        },
+        "IT Security!G13": {
+          "value": "0.65",
+          "cachedValue": "0.65"
+        },
+        "IT Security!M13": {
+          "value": "Maintain Amber at 65%. Confirm receipt, scope and passing status, and complete remediation or rescan if required.",
+          "cachedValue": "Maintain Amber at 65%. Confirm receipt, scope and passing status, and complete remediation or rescan if required."
+        },
+        "IT Security!N13": {
+          "value": "Email chain, 05\u201316 Nov 2026 (latest 16 Nov); see Evidence & Review; provider qualification and scan outcome are reported, not independently verified. No numeric completion provided. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026.",
+          "cachedValue": "Email chain, 05\u201316 Nov 2026 (latest 16 Nov); see Evidence & Review; provider qualification and scan outcome are reported, not independently verified. No numeric completion provided. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026."
+        }
+      }
+    },
+    {
+      "category": "RAG versus management directive",
+      "summary": "D14 is Green; M14 directs Amber. Preserve both for owner reconciliation.",
+      "cells": {
+        "IT Security!B14": {
+          "value": "PCI DSS \u2014 Penetration-Test Evidence",
+          "cachedValue": "PCI DSS \u2014 Penetration-Test Evidence"
+        },
+        "IT Security!D14": {
+          "value": "Green",
+          "cachedValue": "Green"
+        },
+        "IT Security!G14": {
+          "value": "0.85",
+          "cachedValue": "0.85"
+        },
+        "IT Security!M14": {
+          "value": "Maintain Amber at 85%. Confirm accessible reports, scope, findings closure, tester competence and independence documentation.",
+          "cachedValue": "Maintain Amber at 85%. Confirm accessible reports, scope, findings closure, tester competence and independence documentation."
+        },
+        "IT Security!N14": {
+          "value": "Email chain, 05\u201316 Nov 2026 (latest 16 Nov); see Evidence & Review; evidence status confirmed in 16-Nov chain; no numeric penetration-testing completion supplied. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026.",
+          "cachedValue": "Email chain, 05\u201316 Nov 2026 (latest 16 Nov); see Evidence & Review; evidence status confirmed in 16-Nov chain; no numeric penetration-testing completion supplied. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026."
+        }
+      }
+    },
+    {
+      "category": "RAG versus management directive",
+      "summary": "D15 is Green; M15 directs Amber. Preserve both for owner reconciliation.",
+      "cells": {
+        "IT Security!B15": {
+          "value": "UNIS SOC 2 Type I \u2014 System Description and Penetration-Test Clarifications",
+          "cachedValue": "UNIS SOC 2 Type I \u2014 System Description and Penetration-Test Clarifications"
+        },
+        "IT Security!D15": {
+          "value": "Green",
+          "cachedValue": "Green"
+        },
+        "IT Security!G15": {
+          "value": "0.9",
+          "cachedValue": "0.9"
+        },
+        "IT Security!M15": {
+          "value": "Maintain Amber at 90%. Treat the clarification response and high-risk remediation status as the final gates before Johanson quality review.",
+          "cachedValue": "Maintain Amber at 90%. Treat the clarification response and high-risk remediation status as the final gates before Johanson quality review."
+        },
+        "IT Security!N15": {
+          "value": "Email thread: Revised UNIS SOC 2 Type I System Description for Review, latest Dillon response 23-Nov-2026 PST.",
+          "cachedValue": "Email thread: Revised UNIS SOC 2 Type I System Description for Review, latest Dillon response 23-Nov-2026 PST."
+        }
+      }
+    },
+    {
+      "category": "RAG versus management directive",
+      "summary": "D4 is Green; M4 directs Amber. Preserve both for owner reconciliation.",
+      "cells": {
+        "Infrastructure & Cloud!B4": {
+          "value": "Atlanta 6150 LaGrange Internet",
+          "cachedValue": "Atlanta 6150 LaGrange Internet"
+        },
+        "Infrastructure & Cloud!D4": {
+          "value": "Green",
+          "cachedValue": "Green"
+        },
+        "Infrastructure & Cloud!G4": {
+          "value": "0.95",
+          "cachedValue": "0.95"
+        },
+        "Infrastructure & Cloud!M4": {
+          "value": "Keep Amber at 95% until end-to-end validation and site acceptance are documented.",
+          "cachedValue": "Keep Amber at 95% until end-to-end validation and site acceptance are documented."
+        },
+        "Infrastructure & Cloud!N4": {
+          "value": "Project Updates as of 2026-11-22; IT Infrastructure and Site Operations Checkpoint as of 2026-11-23 PST.",
+          "cachedValue": "Project Updates as of 2026-11-22; IT Infrastructure and Site Operations Checkpoint as of 2026-11-23 PST."
+        }
+      }
+    },
+    {
+      "category": "RAG versus management directive",
+      "summary": "D36 is Amber; M36 directs Red. Preserve both for owner reconciliation.",
+      "cells": {
+        "Infrastructure & Cloud!B36": {
+          "value": "Walnut Cooling Approval & Installation",
+          "cachedValue": "Walnut Cooling Approval & Installation"
+        },
+        "Infrastructure & Cloud!D36": {
+          "value": "Amber",
+          "cachedValue": "Amber"
+        },
+        "Infrastructure & Cloud!G36": {
+          "value": "0.75",
+          "cachedValue": "0.75"
+        },
+        "Infrastructure & Cloud!M36": {
+          "value": "Maintain Red until written approval, scheduled installation, commissioning results, and temperature acceptance are documented. 13-Nov context: Walnut server-hosting role remains undecided and migration-related internet upgrade is on hold; confirm approved site scope before committing move-related spend or outages.",
+          "cachedValue": "Maintain Red until written approval, scheduled installation, commissioning results, and temperature acceptance are documented. 13-Nov context: Walnut server-hosting role remains undecided and migration-related internet upgrade is on hold; confirm approved site scope before committing move-related spend or outages."
+        },
+        "Infrastructure & Cloud!N36": {
+          "value": "Buena Park IT Relocation Readiness Status and Next Steps email, 29-Oct-2026; IT Infrastructure and Network Meeting Notes, 30-Oct-2026 PST. | Update evidence: S2, S5, S1. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied. | RAG aligned to the existing explicit Red management instruction.",
+          "cachedValue": "Buena Park IT Relocation Readiness Status and Next Steps email, 29-Oct-2026; IT Infrastructure and Network Meeting Notes, 30-Oct-2026 PST. | Update evidence: S2, S5, S1. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied. | RAG aligned to the existing explicit Red management instruction."
+        }
+      }
+    },
+    {
+      "category": "Separate reviewer assessment",
+      "summary": "Reviewer risk differs from the RAG cell; it is a narrative assessment, not a replacement classification or confirmed incident.",
+      "cells": {
+        "Infrastructure & Cloud!D41": {
+          "value": "Amber",
+          "cachedValue": "Amber"
+        },
+        "Infrastructure & Cloud!M41": {
+          "value": "Reviewer Red: permanent service remains inactive despite order closure. Obtain activation evidence and preserve temporary connectivity; do not declare the transition complete.",
+          "cachedValue": "Reviewer Red: permanent service remains inactive despite order closure. Obtain activation evidence and preserve temporary connectivity; do not declare the transition complete."
+        },
+        "Infrastructure & Cloud!N41": {
+          "value": "Project Updates as of 08-Nov-2026. | Update evidence: S3. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied. | Red is reviewer risk assessment, not a quoted confirmed incident severity.",
+          "cachedValue": "Project Updates as of 08-Nov-2026. | Update evidence: S3. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied. | Red is reviewer risk assessment, not a quoted confirmed incident severity."
+        }
+      }
+    },
+    {
+      "category": "RAG versus management directive",
+      "summary": "D63 is Amber; M63 directs Red. Preserve both for owner reconciliation.",
+      "cells": {
+        "Infrastructure & Cloud!B63": {
+          "value": "Hyper-V Capacity, VM Inventory & Legacy Host Remediation",
+          "cachedValue": "Hyper-V Capacity, VM Inventory & Legacy Host Remediation"
+        },
+        "Infrastructure & Cloud!D63": {
+          "value": "Amber",
+          "cachedValue": "Amber"
+        },
+        "Infrastructure & Cloud!G63": {
+          "value": "0.55",
+          "cachedValue": "0.55"
+        },
+        "Infrastructure & Cloud!M63": {
+          "value": "Maintain Red until critical workload capacity, backup, restore, target placement, and legacy-host risks are controlled.",
+          "cachedValue": "Maintain Red until critical workload capacity, backup, restore, target placement, and legacy-host risks are controlled."
+        },
+        "Infrastructure & Cloud!N63": {
+          "value": "October 21 Project Follow-Up: Relocation Decisions, Site Status, and Next Steps. | Overlap: #61; retain source history; do not sum as independent scope. | Update evidence: S1. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied. | RAG aligned to the existing explicit Red management instruction.",
+          "cachedValue": "October 21 Project Follow-Up: Relocation Decisions, Site Status, and Next Steps. | Overlap: #61; retain source history; do not sum as independent scope. | Update evidence: S1. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied. | RAG aligned to the existing explicit Red management instruction."
+        }
+      }
+    },
+    {
+      "category": "RAG versus management directive",
+      "summary": "D64 is Amber; M64 directs Red. Preserve both for owner reconciliation.",
+      "cells": {
+        "Infrastructure & Cloud!B64": {
+          "value": "Stimson Supermicro Server, DNS & VPN Health Validation",
+          "cachedValue": "Stimson Supermicro Server, DNS & VPN Health Validation"
+        },
+        "Infrastructure & Cloud!D64": {
+          "value": "Amber",
+          "cachedValue": "Amber"
+        },
+        "Infrastructure & Cloud!G64": {
+          "value": "0.6",
+          "cachedValue": "0.6"
+        },
+        "Infrastructure & Cloud!M64": {
+          "value": "Maintain Red until root cause or risk containment, recovery evidence, and the hosting recommendation are approved.",
+          "cachedValue": "Maintain Red until root cause or risk containment, recovery evidence, and the hosting recommendation are approved."
+        },
+        "Infrastructure & Cloud!N64": {
+          "value": "October 21 Project Follow-Up: Relocation Decisions, Site Status, and Next Steps. | Update evidence: S1. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied. | RAG aligned to the existing explicit Red management instruction.",
+          "cachedValue": "October 21 Project Follow-Up: Relocation Decisions, Site Status, and Next Steps. | Update evidence: S1. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied. | RAG aligned to the existing explicit Red management instruction."
+        }
+      }
+    },
+    {
+      "category": "Separate reviewer assessment",
+      "summary": "Reviewer risk differs from the RAG cell; it is a narrative assessment, not a replacement classification or confirmed incident.",
+      "cells": {
+        "Infrastructure & Cloud!D94": {
+          "value": "Amber",
+          "cachedValue": "Amber"
+        },
+        "Infrastructure & Cloud!M94": {
+          "value": "Reviewer Red for potentially material unresolved access risk, not a declaration of a confirmed breach. Track containment and permission evidence separately from migration.",
+          "cachedValue": "Reviewer Red for potentially material unresolved access risk, not a declaration of a confirmed breach. Track containment and permission evidence separately from migration."
+        },
+        "Infrastructure & Cloud!N94": {
+          "value": "Evidence: S6. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log. | Red is reviewer risk assessment, not a quoted confirmed incident severity.",
+          "cachedValue": "Evidence: S6. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log. | Red is reviewer risk assessment, not a quoted confirmed incident severity."
+        }
+      }
+    },
+    {
+      "category": "RAG versus management directive",
+      "summary": "D8 is Green; M8 directs Amber. Preserve both for owner reconciliation.",
+      "cells": {
+        "WCS Engineering!B8": {
+          "value": "Shelf-to-Person AGV Project",
+          "cachedValue": "Shelf-to-Person AGV Project"
+        },
+        "WCS Engineering!D8": {
+          "value": "Green",
+          "cachedValue": "Green"
+        },
+        "WCS Engineering!G8": {
+          "value": "0.9",
+          "cachedValue": "0.9"
+        },
+        "WCS Engineering!M8": {
+          "value": "Keep Amber at Brant's confirmed 85% until documented test results, defect closure, and business acceptance support an increase.",
+          "cachedValue": "Keep Amber at Brant's confirmed 85% until documented test results, defect closure, and business acceptance support an increase."
+        },
+        "WCS Engineering!N8": {
+          "value": "WCS Engineering Project Update, Brant Ji, 21-Nov-2026; Final Project Checkpoint, Anuj, 23-Nov-2026.",
+          "cachedValue": "WCS Engineering Project Update, Brant Ji, 21-Nov-2026; Final Project Checkpoint, Anuj, 23-Nov-2026."
+        }
+      }
+    },
+    {
+      "category": "RAG versus management directive",
+      "summary": "D10 is Green; M10 directs Amber. Preserve both for owner reconciliation.",
+      "cells": {
+        "WCS Engineering!B10": {
+          "value": "Equipment Management System (EMS)",
+          "cachedValue": "Equipment Management System (EMS)"
+        },
+        "WCS Engineering!D10": {
+          "value": "Green",
+          "cachedValue": "Green"
+        },
+        "WCS Engineering!G10": {
+          "value": "0.9",
+          "cachedValue": "0.9"
+        },
+        "WCS Engineering!M10": {
+          "value": "Keep Amber at 90% until deployment, access, initial records, and accountable ownership are verified.",
+          "cachedValue": "Keep Amber at 90% until deployment, access, initial records, and accountable ownership are verified."
+        },
+        "WCS Engineering!N10": {
+          "value": "Final Project Checkpoint, Anuj, 23-Nov-2026.",
+          "cachedValue": "Final Project Checkpoint, Anuj, 23-Nov-2026."
+        }
+      }
+    },
+    {
+      "category": "RAG versus management directive",
+      "summary": "D6 is Green; M6 directs Amber. Preserve both for owner reconciliation.",
+      "cells": {
+        "UNIS.CO Email & Ticketing!B6": {
+          "value": "Active PH Employee and Mailbox Inventory",
+          "cachedValue": "Active PH Employee and Mailbox Inventory"
+        },
+        "UNIS.CO Email & Ticketing!D6": {
+          "value": "Green",
+          "cachedValue": "Green"
+        },
+        "UNIS.CO Email & Ticketing!G6": {
+          "value": "1",
+          "cachedValue": "1"
+        },
+        "UNIS.CO Email & Ticketing!M6": {
+          "value": "Keep this row Amber until the Phase II population, dependencies, retention rules, and rollout sequence are approved.",
+          "cachedValue": "Keep this row Amber until the Phase II population, dependencies, retention rules, and rollout sequence are approved."
+        },
+        "UNIS.CO Email & Ticketing!N6": {
+          "value": "Re: Unis.co Account Migration Phase II thread, updated through 19-Oct-2026 PST.",
+          "cachedValue": "Re: Unis.co Account Migration Phase II thread, updated through 19-Oct-2026 PST."
+        }
+      }
+    },
+    {
+      "category": "RAG versus management directive",
+      "summary": "D12 is Green; M12 directs Amber. Preserve both for owner reconciliation.",
+      "cells": {
+        "UNIS.CO Email & Ticketing!B12": {
+          "value": "Ticketing BCP and Operational Contingency",
+          "cachedValue": "Ticketing BCP and Operational Contingency"
+        },
+        "UNIS.CO Email & Ticketing!D12": {
+          "value": "Green",
+          "cachedValue": "Green"
+        },
+        "UNIS.CO Email & Ticketing!G12": {
+          "value": "1",
+          "cachedValue": "1"
+        },
+        "UNIS.CO Email & Ticketing!M12": {
+          "value": "Keep Amber and block broader mail enforcement until the fallback is approved, communicated, and tested. Do not reopen Phase 1 for this follow-on dependency.",
+          "cachedValue": "Keep Amber and block broader mail enforcement until the fallback is approved, communicated, and tested. Do not reopen Phase 1 for this follow-on dependency."
+        },
+        "UNIS.CO Email & Ticketing!N12": {
+          "value": "Unis.co Account Migration PH Operations email workflow and Phase 1 sign-off thread; urgent-request fallback remains a follow-on requirement.",
+          "cachedValue": "Unis.co Account Migration PH Operations email workflow and Phase 1 sign-off thread; urgent-request fallback remains a follow-on requirement."
+        }
+      }
+    },
+    {
+      "category": "RAG versus management directive",
+      "summary": "D17 is Green; M17 directs Amber. Preserve both for owner reconciliation.",
+      "cells": {
+        "UNIS.CO Email & Ticketing!B17": {
+          "value": "External Microsoft Teams Invitation Workflow",
+          "cachedValue": "External Microsoft Teams Invitation Workflow"
+        },
+        "UNIS.CO Email & Ticketing!D17": {
+          "value": "Green",
+          "cachedValue": "Green"
+        },
+        "UNIS.CO Email & Ticketing!G17": {
+          "value": "1",
+          "cachedValue": "1"
+        },
+        "UNIS.CO Email & Ticketing!M17": {
+          "value": "Keep Amber until the reply behavior is resolved or formally accepted, end-to-end calendar tests pass, and operating guidance is published.",
+          "cachedValue": "Keep Amber until the reply behavior is resolved or formally accepted, end-to-end calendar tests pass, and operating guidance is published."
+        },
+        "UNIS.CO Email & Ticketing!N17": {
+          "value": "Re: Teams Meeting Invites to External Customers thread, updated through 20-Oct-2026 PST.",
+          "cachedValue": "Re: Teams Meeting Invites to External Customers thread, updated through 20-Oct-2026 PST."
+        }
+      }
+    },
+    {
+      "category": "RAG versus management directive",
+      "summary": "D3 is Green; M3 directs Amber. Preserve both for owner reconciliation.",
+      "cells": {
+        "Samba-Sharepoint Migration!B3": {
+          "value": "Contracts & Rates Migration and Business Validation",
+          "cachedValue": "Contracts & Rates Migration and Business Validation"
+        },
+        "Samba-Sharepoint Migration!D3": {
+          "value": "Green",
+          "cachedValue": "Green"
+        },
+        "Samba-Sharepoint Migration!G3": {
+          "value": "1",
+          "cachedValue": "1"
+        },
+        "Samba-Sharepoint Migration!M3": {
+          "value": "Keep Amber at 95% until business validation and exception closure are documented.",
+          "cachedValue": "Keep Amber at 95% until business validation and exception closure are documented."
+        },
+        "Samba-Sharepoint Migration!N3": {
+          "value": "Contracts & Rates update 2026-11-19 to 2026-11-20; source folder 6.68 GB; parent Back Office folder 1.04 TB.",
+          "cachedValue": "Contracts & Rates update 2026-11-19 to 2026-11-20; source folder 6.68 GB; parent Back Office folder 1.04 TB."
+        }
+      }
+    },
+    {
+      "category": "Completion versus management directive",
+      "summary": "G3 is 100%; M3 retains 95%. No correction inferred.",
+      "cells": {
+        "Samba-Sharepoint Migration!G3": {
+          "value": "1",
+          "cachedValue": "1"
+        },
+        "Samba-Sharepoint Migration!I3": {
+          "value": "Billy confirmed migration of the 6.68 GB folder from F:\\Shared\\Back Office\\Accounting\\I3PL. The SharePoint location is ready for Samuel and David to review.",
+          "cachedValue": "Billy confirmed migration of the 6.68 GB folder from F:\\Shared\\Back Office\\Accounting\\I3PL. The SharePoint location is ready for Samuel and David to review."
+        },
+        "Samba-Sharepoint Migration!M3": {
+          "value": "Keep Amber at 95% until business validation and exception closure are documented.",
+          "cachedValue": "Keep Amber at 95% until business validation and exception closure are documented."
+        },
+        "Samba-Sharepoint Migration!N3": {
+          "value": "Contracts & Rates update 2026-11-19 to 2026-11-20; source folder 6.68 GB; parent Back Office folder 1.04 TB.",
+          "cachedValue": "Contracts & Rates update 2026-11-19 to 2026-11-20; source folder 6.68 GB; parent Back Office folder 1.04 TB."
+        }
+      }
+    },
+    {
+      "category": "Closure conflict",
+      "summary": "100% / Green coexist with troubleshooting not started and no later closure evidence.",
+      "cells": {
+        "Infrastructure & Cloud!C14": {
+          "value": "Conference-room troubleshooting not started / maintenance window still required",
+          "cachedValue": "Conference-room troubleshooting not started / maintenance window still required"
+        },
+        "Infrastructure & Cloud!D14": {
+          "value": "Green",
+          "cachedValue": "Green"
+        },
+        "Infrastructure & Cloud!F14": {
+          "value": "TBD after room access is scheduled",
+          "cachedValue": "TBD after room access is scheduled"
+        },
+        "Infrastructure & Cloud!G14": {
+          "value": "1",
+          "cachedValue": "1"
+        },
+        "Infrastructure & Cloud!I14": {
+          "value": "Troubleshooting has not started because the room is continuously occupied.",
+          "cachedValue": "Troubleshooting has not started because the room is continuously occupied."
+        },
+        "Infrastructure & Cloud!J14": {
+          "value": "Coordinate a dedicated maintenance window.",
+          "cachedValue": "Coordinate a dedicated maintenance window."
+        },
+        "Infrastructure & Cloud!N14": {
+          "value": "8/19 status update | Update evidence: S1. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log. | Corrected internally contradictory completion/status; no later closure evidence.",
+          "cachedValue": "8/19 status update | Update evidence: S1. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log. | Corrected internally contradictory completion/status; no later closure evidence."
+        }
+      }
+    },
+    {
+      "category": "Mixed closure wording",
+      "summary": "Status says unavailable and successful-session test complete; next steps still request that test. Completion is 85%.",
+      "cells": {
+        "Infrastructure & Cloud!C31": {
+          "value": "Remote desktop unavailable / troubleshooting and successful-session test complete",
+          "cachedValue": "Remote desktop unavailable / troubleshooting and successful-session test complete"
+        },
+        "Infrastructure & Cloud!D31": {
+          "value": "Amber",
+          "cachedValue": "Amber"
+        },
+        "Infrastructure & Cloud!F31": {
+          "value": "N/A",
+          "cachedValue": "N/A"
+        },
+        "Infrastructure & Cloud!G31": {
+          "value": "0.85",
+          "cachedValue": "0.85"
+        },
+        "Infrastructure & Cloud!I31": {
+          "value": "Armin cannot connect. Two agent reinstall attempts did not resolve the issue; Billy offered to troubleshoot.",
+          "cachedValue": "Armin cannot connect. Two agent reinstall attempts did not resolve the issue; Billy offered to troubleshoot."
+        },
+        "Infrastructure & Cloud!J31": {
+          "value": "Billy and Armin to check the connection, agent health, and access path; verify a successful session.",
+          "cachedValue": "Billy and Armin to check the connection, agent health, and access path; verify a successful session."
+        },
+        "Infrastructure & Cloud!N31": {
+          "value": "IT daily standup notes provided Sep 27, 2026; meeting date not specified. | Update evidence: S1. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log. | Corrected internally contradictory completion/status; no later closure evidence.",
+          "cachedValue": "IT daily standup notes provided Sep 27, 2026; meeting date not specified. | Update evidence: S1. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log. | Corrected internally contradictory completion/status; no later closure evidence."
+        }
+      }
+    },
+    {
+      "category": "Completion evidence caveat",
+      "summary": "Numeric 60% remains beside a source note saying completion is not quantifiable from supplied evidence.",
+      "cells": {
+        "Infrastructure & Cloud!G91": {
+          "value": "0.6",
+          "cachedValue": "0.6"
+        },
+        "Infrastructure & Cloud!N91": {
+          "value": "Evidence: S4, S6. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log.",
+          "cachedValue": "Evidence: S4, S6. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log."
+        }
+      }
+    },
+    {
+      "category": "Completion evidence caveat",
+      "summary": "Numeric 60% remains beside a source note saying completion is not quantifiable from supplied evidence.",
+      "cells": {
+        "Infrastructure & Cloud!G92": {
+          "value": "0.6",
+          "cachedValue": "0.6"
+        },
+        "Infrastructure & Cloud!N92": {
+          "value": "Evidence: S6. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log.",
+          "cachedValue": "Evidence: S6. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log."
+        }
+      }
+    },
+    {
+      "category": "Completion evidence caveat",
+      "summary": "Numeric 60% remains beside a source note saying completion is not quantifiable from supplied evidence.",
+      "cells": {
+        "Infrastructure & Cloud!G93": {
+          "value": "0.6",
+          "cachedValue": "0.6"
+        },
+        "Infrastructure & Cloud!N93": {
+          "value": "Evidence: S5, S6. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log.",
+          "cachedValue": "Evidence: S5, S6. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log."
+        }
+      }
+    },
+    {
+      "category": "Completion evidence caveat",
+      "summary": "Numeric 60% remains beside a source note saying completion is not quantifiable from supplied evidence.",
+      "cells": {
+        "Infrastructure & Cloud!G94": {
+          "value": "0.6",
+          "cachedValue": "0.6"
+        },
+        "Infrastructure & Cloud!N94": {
+          "value": "Evidence: S6. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log. | Red is reviewer risk assessment, not a quoted confirmed incident severity.",
+          "cachedValue": "Evidence: S6. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log. | Red is reviewer risk assessment, not a quoted confirmed incident severity."
+        }
+      }
+    },
+    {
+      "category": "Completion evidence caveat",
+      "summary": "Numeric 60% remains beside a source note saying completion is not quantifiable from supplied evidence.",
+      "cells": {
+        "Infrastructure & Cloud!G95": {
+          "value": "0.6",
+          "cachedValue": "0.6"
+        },
+        "Infrastructure & Cloud!N95": {
+          "value": "Evidence: S6. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log.",
+          "cachedValue": "Evidence: S6. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log."
+        }
+      }
+    },
+    {
+      "category": "Completion evidence caveat",
+      "summary": "Numeric 60% remains beside a source note saying completion is not quantifiable from supplied evidence.",
+      "cells": {
+        "Infrastructure & Cloud!G96": {
+          "value": "0.6",
+          "cachedValue": "0.6"
+        },
+        "Infrastructure & Cloud!N96": {
+          "value": "Evidence: S4, S5. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log.",
+          "cachedValue": "Evidence: S4, S5. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log."
+        }
+      }
+    },
+    {
+      "category": "Completion evidence caveat",
+      "summary": "Numeric 60% remains beside a source note saying completion is not quantifiable from supplied evidence.",
+      "cells": {
+        "Infrastructure & Cloud!G97": {
+          "value": "0.6",
+          "cachedValue": "0.6"
+        },
+        "Infrastructure & Cloud!N97": {
+          "value": "Evidence: S4. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log.",
+          "cachedValue": "Evidence: S4. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log."
+        }
+      }
+    },
+    {
+      "category": "Completion evidence caveat",
+      "summary": "Numeric 60% remains beside a source note saying completion is not quantifiable from supplied evidence.",
+      "cells": {
+        "Infrastructure & Cloud!G98": {
+          "value": "0.6",
+          "cachedValue": "0.6"
+        },
+        "Infrastructure & Cloud!N98": {
+          "value": "Evidence: S4. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log.",
+          "cachedValue": "Evidence: S4. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log."
+        }
+      }
+    },
+    {
+      "category": "Unavailable external provenance",
+      "summary": "Notes reference Infrastructure Review and S-source files absent from this attachment.",
+      "cells": {
+        "Infrastructure & Cloud!N91": {
+          "value": "Evidence: S4, S6. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log.",
+          "cachedValue": "Evidence: S4, S6. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log."
+        },
+        "Infrastructure & Cloud!N92": {
+          "value": "Evidence: S6. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log.",
+          "cachedValue": "Evidence: S6. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log."
+        },
+        "Infrastructure & Cloud!N93": {
+          "value": "Evidence: S5, S6. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log.",
+          "cachedValue": "Evidence: S5, S6. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log."
+        },
+        "Infrastructure & Cloud!N94": {
+          "value": "Evidence: S6. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log. | Red is reviewer risk assessment, not a quoted confirmed incident severity.",
+          "cachedValue": "Evidence: S6. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log. | Red is reviewer risk assessment, not a quoted confirmed incident severity."
+        },
+        "Infrastructure & Cloud!N95": {
+          "value": "Evidence: S6. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log.",
+          "cachedValue": "Evidence: S6. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log."
+        },
+        "Infrastructure & Cloud!N96": {
+          "value": "Evidence: S4, S5. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log.",
+          "cachedValue": "Evidence: S4, S5. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log."
+        },
+        "Infrastructure & Cloud!N97": {
+          "value": "Evidence: S4. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log.",
+          "cachedValue": "Evidence: S4. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log."
+        },
+        "Infrastructure & Cloud!N98": {
+          "value": "Evidence: S4. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log.",
+          "cachedValue": "Evidence: S4. See Infrastructure Review for source filenames. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log."
+        }
+      }
+    },
+    {
+      "category": "Acceptance / scope clarification",
+      "summary": "100% and Completed coexist with UAT, sizing or procurement next steps; confirm whether those steps are outside completed scope.",
+      "cells": {
+        "IoT!G4": {
+          "value": "1",
+          "cachedValue": "1"
+        },
+        "IoT!H4": {
+          "value": "Completed",
+          "cachedValue": "Completed"
+        },
+        "IoT!I4": {
+          "value": "Monitoring Engine V2, iOS and Backend API are allcompleted.\nEnd users are using the IoT platform.",
+          "cachedValue": "Monitoring Engine V2, iOS and Backend API are allcompleted.\nEnd users are using the IoT platform."
+        },
+        "IoT!J4": {
+          "value": "iOS \u2192 Security UAT \u2192 Go/No-Go.",
+          "cachedValue": "iOS \u2192 Security UAT \u2192 Go/No-Go."
+        }
+      }
+    },
+    {
+      "category": "Acceptance / scope clarification",
+      "summary": "100% and Completed coexist with UAT, sizing or procurement next steps; confirm whether those steps are outside completed scope.",
+      "cells": {
+        "IoT!G5": {
+          "value": "1",
+          "cachedValue": "1"
+        },
+        "IoT!H5": {
+          "value": "Completed",
+          "cachedValue": "Completed"
+        },
+        "IoT!I5": {
+          "value": "Camera scope and AI use cases are all configured, ready to .User Usage",
+          "cachedValue": "Camera scope and AI use cases are all configured, ready to .User Usage"
+        },
+        "IoT!J5": {
+          "value": "Camera selection \u2192 algorithm mapping \u2192 GPU sizing.",
+          "cachedValue": "Camera selection \u2192 algorithm mapping \u2192 GPU sizing."
+        }
+      }
+    },
+    {
+      "category": "Acceptance / scope clarification",
+      "summary": "100% and Completed coexist with UAT, sizing or procurement next steps; confirm whether those steps are outside completed scope.",
+      "cells": {
+        "IoT!G6": {
+          "value": "1",
+          "cachedValue": "1"
+        },
+        "IoT!H6": {
+          "value": "Completed\nnote:Nearly one month of continuous monitoring shows GPU, memory and bandwidth metrics are fairly stable. The server also has 7\u00d724 performance monitoring and alerting, so it is capable of running our existing system application architecture.",
+          "cachedValue": "Completed\nnote:Nearly one month of continuous monitoring shows GPU, memory and bandwidth metrics are fairly stable. The server also has 7\u00d724 performance monitoring and alerting, so it is capable of running our existing system application architecture."
+        },
+        "IoT!I6": {
+          "value": "The BP\u2011hosted GPU can cover the workloads for both the BP site and Walnut site.",
+          "cachedValue": "The BP\u2011hosted GPU can cover the workloads for both the BP site and Walnut site."
+        },
+        "IoT!J6": {
+          "value": "Finalize GPU specifications and procurement after camera matrix completion.",
+          "cachedValue": "Finalize GPU specifications and procurement after camera matrix completion."
+        }
+      }
+    },
+    {
+      "category": "Unavailable source image",
+      "summary": "DISPIMG caches #NAME?; ZIP contains neither image binaries nor a cellimages part. No recoverable image is packaged.",
+      "cells": {
+        "IoT!N6": {
+          "value": "=_xlfn.DISPIMG(\"ID_BFCB287FF50949ACB47F716BD1E40440\",1)",
+          "cachedValue": "#NAME?"
+        }
+      }
+    },
+    {
+      "category": "Completion versus narrative",
+      "summary": "G8 is 90%; I8 and M8 retain 85%. D8 is Green while M8 directs Amber.",
+      "cells": {
+        "WCS Engineering!D8": {
+          "value": "Green",
+          "cachedValue": "Green"
+        },
+        "WCS Engineering!G8": {
+          "value": "0.9",
+          "cachedValue": "0.9"
+        },
+        "WCS Engineering!I8": {
+          "value": "Brant confirmed that the WCS team is continuing integration and test work and instructed that completion remain at 85%. RCS demo testing was previously completed. Remaining integration, functional testing, defect closure, and acceptance are still open.",
+          "cachedValue": "Brant confirmed that the WCS team is continuing integration and test work and instructed that completion remain at 85%. RCS demo testing was previously completed. Remaining integration, functional testing, defect closure, and acceptance are still open."
+        },
+        "WCS Engineering!M8": {
+          "value": "Keep Amber at Brant's confirmed 85% until documented test results, defect closure, and business acceptance support an increase.",
+          "cachedValue": "Keep Amber at Brant's confirmed 85% until documented test results, defect closure, and business acceptance support an increase."
+        }
+      }
+    },
+    {
+      "category": "Completion versus narrative",
+      "summary": "G2 is 100% / D2 Green, while I2 and N2 retain 59% after the framework upgrade.",
+      "cells": {
+        "IT Compliance Program!C2": {
+          "value": "PCI DSS v4.0.1 implementation active / SAQ-D Merchant questionnaire due 13-Nov-2026",
+          "cachedValue": "PCI DSS v4.0.1 implementation active / SAQ-D Merchant questionnaire due 13-Nov-2026"
+        },
+        "IT Compliance Program!D2": {
+          "value": "Green",
+          "cachedValue": "Green"
+        },
+        "IT Compliance Program!G2": {
+          "value": "1",
+          "cachedValue": "1"
+        },
+        "IT Compliance Program!I2": {
+          "value": "Qingmin Li is the technical liaison and has taken over implementation leadership from Mike Wang. Vanta was upgraded to PCI DSS v4.0.1, reducing measured completion from approximately 95% to 59% because the framework added requirements. About 110 Vanta tasks remain, largely unevaluated or unassigned. ATSEC consulting and ASV external vulnerability-scanning services are purchased; PCI applications are protected by WAF.",
+          "cachedValue": "Qingmin Li is the technical liaison and has taken over implementation leadership from Mike Wang. Vanta was upgraded to PCI DSS v4.0.1, reducing measured completion from approximately 95% to 59% because the framework added requirements. About 110 Vanta tasks remain, largely unevaluated or unassigned. ATSEC consulting and ASV external vulnerability-scanning services are purchased; PCI applications are protected by WAF."
+        },
+        "IT Compliance Program!J2": {
+          "value": "Complete and submit the initial SAQ-D Merchant questionnaire by 13-Nov-2026 Beijing time; obtain ATSEC review within about three business days and before 19-Nov; finalize SAQ-D by 30-Nov; assign all remaining Vanta tasks with closure dates; coordinate internal and external penetration testing; confirm year-end sign-off criteria with Victor Cui.",
+          "cachedValue": "Complete and submit the initial SAQ-D Merchant questionnaire by 13-Nov-2026 Beijing time; obtain ATSEC review within about three business days and before 19-Nov; finalize SAQ-D by 30-Nov; assign all remaining Vanta tasks with closure dates; coordinate internal and external penetration testing; confirm year-end sign-off criteria with Victor Cui."
+        },
+        "IT Compliance Program!N2": {
+          "value": "PCI DSS Project: Points of Contact and Updates, received 09-Nov-2026 PST. Completion corrected to 59% after PCI DSS v4.0.1 framework upgrade.",
+          "cachedValue": "PCI DSS Project: Points of Contact and Updates, received 09-Nov-2026 PST. Completion corrected to 59% after PCI DSS v4.0.1 framework upgrade."
+        }
+      }
+    },
+    {
+      "category": "RAG versus source note",
+      "summary": "D6 remains Green while N6 says RAG corrected to Amber. Readiness 97% and formal testing not started remain distinct source facts.",
+      "cells": {
+        "IT Compliance Program!D6": {
+          "value": "Green",
+          "cachedValue": "Green"
+        },
+        "IT Compliance Program!G6": {
+          "value": "0.97",
+          "cachedValue": "0.97"
+        },
+        "IT Compliance Program!I6": {
+          "value": "Readiness remains reported at 97%. The penetration-test evidence now includes scope, methodology, tools, tester experience, organizational independence, TMS identification, and confirmation that all high-risk findings were remediated. Formal testing has not started because the final System Description remains in quality review with Johanson\u2019s audit director.",
+          "cachedValue": "Readiness remains reported at 97%. The penetration-test evidence now includes scope, methodology, tools, tester experience, organizational independence, TMS identification, and confirmation that all high-risk findings were remediated. Formal testing has not started because the final System Description remains in quality review with Johanson\u2019s audit director."
+        },
+        "IT Compliance Program!N6": {
+          "value": "Re: Revised UNIS SOC 2 Type I System Description for Review, latest update 01-Dec-2026 PST. Readiness retained at 97%; RAG corrected to Amber because formal testing has not started.",
+          "cachedValue": "Re: Revised UNIS SOC 2 Type I System Description for Review, latest update 01-Dec-2026 PST. Readiness retained at 97%; RAG corrected to Amber because formal testing has not started."
+        }
+      }
+    },
+    {
+      "category": "Chronology clarification",
+      "summary": "Progress describes Thursday (10/8) pickup, but cited meeting notes are 11-Sep-2026. Delivery remains TBD (3-4 weeks).",
+      "cells": {
+        "IT Compliance Program!F14": {
+          "value": "TBD (3-4 weeks)",
+          "cachedValue": "TBD (3-4 weeks)"
+        },
+        "IT Compliance Program!I14": {
+          "value": "The vendor collected UNIS and ITEM equipment on Thursday (10/8); certificates are expected three to four weeks after pickup.",
+          "cachedValue": "The vendor collected UNIS and ITEM equipment on Thursday (10/8); certificates are expected three to four weeks after pickup."
+        },
+        "IT Compliance Program!N14": {
+          "value": "IT Network Team Meeting Notes, 11-Sep-2026 PST",
+          "cachedValue": "IT Network Team Meeting Notes, 11-Sep-2026 PST"
+        }
+      }
+    },
+    {
+      "category": "Evidence beyond labelled reporting week",
+      "summary": "Filename labels Week of 22Nov; source notes explicitly cite 01-Dec-2026. Preserve all source dates without claiming a 22-Nov as-of cutoff or inferring a trend.",
+      "cells": {
+        "IT Compliance Program!I3": {
+          "value": "Johanson\u2019s engagement record shows a 09-Nov-2026 as-of date, which Dillon is re-checking against the signed scoping form. All System Description comments and penetration-testing clarifications were answered. The final System Description entered quality review on 24-Nov-2026 and remains with the audit director. Quality review has not cleared, so formal testing has not started.",
+          "cachedValue": "Johanson\u2019s engagement record shows a 09-Nov-2026 as-of date, which Dillon is re-checking against the signed scoping form. All System Description comments and penetration-testing clarifications were answered. The final System Description entered quality review on 24-Nov-2026 and remains with the audit director. Quality review has not cleared, so formal testing has not started."
+        },
+        "IT Compliance Program!I13": {
+          "value": "The scoping form was submitted, the audit team was assigned, and engagement-specific Vanta access was granted. System Description comments and penetration-testing questions were resolved. The final System Description has been with the audit director since 24-Nov-2026. Testing has not started while quality review remains open.",
+          "cachedValue": "The scoping form was submitted, the audit team was assigned, and engagement-specific Vanta access was granted. System Description comments and penetration-testing questions were resolved. The final System Description has been with the audit director since 24-Nov-2026. Testing has not started while quality review remains open."
+        },
+        "IT Compliance Program!N3": {
+          "value": "Re: Revised UNIS SOC 2 Type I System Description for Review, latest update 01-Dec-2026 PST. Overall completion remains 85%; System Description readiness is tracked separately.",
+          "cachedValue": "Re: Revised UNIS SOC 2 Type I System Description for Review, latest update 01-Dec-2026 PST. Overall completion remains 85%; System Description readiness is tracked separately."
+        },
+        "IT Compliance Program!N5": {
+          "value": "Re: Revised UNIS SOC 2 Type I System Description for Review, responses 20-24 Nov and status update 01-Dec-2026 PST. Completion increased to 95% for scope and System Description alignment.",
+          "cachedValue": "Re: Revised UNIS SOC 2 Type I System Description for Review, responses 20-24 Nov and status update 01-Dec-2026 PST. Completion increased to 95% for scope and System Description alignment."
+        },
+        "IT Compliance Program!N6": {
+          "value": "Re: Revised UNIS SOC 2 Type I System Description for Review, latest update 01-Dec-2026 PST. Readiness retained at 97%; RAG corrected to Amber because formal testing has not started.",
+          "cachedValue": "Re: Revised UNIS SOC 2 Type I System Description for Review, latest update 01-Dec-2026 PST. Readiness retained at 97%; RAG corrected to Amber because formal testing has not started."
+        },
+        "IT Compliance Program!N13": {
+          "value": "Re: Revised UNIS SOC 2 Type I System Description for Review, latest update 01-Dec-2026 PST. Completion corrected to 90% for administrative and readiness gates; testing and reporting remain open.",
+          "cachedValue": "Re: Revised UNIS SOC 2 Type I System Description for Review, latest update 01-Dec-2026 PST. Completion corrected to 90% for administrative and readiness gates; testing and reporting remain open."
+        }
+      }
+    },
+    {
+      "category": "Closure / implementation clarification",
+      "summary": "100% coexists with read-only control requested and delivery pending technical implementation and user notice.",
+      "cells": {
+        "Samba-Sharepoint Migration!C4": {
+          "value": "Read-only control requested to prevent additions or updates on the legacy Samba copy",
+          "cachedValue": "Read-only control requested to prevent additions or updates on the legacy Samba copy"
+        },
+        "Samba-Sharepoint Migration!F4": {
+          "value": "TBD pending technical implementation and user notice",
+          "cachedValue": "TBD pending technical implementation and user notice"
+        },
+        "Samba-Sharepoint Migration!G4": {
+          "value": "1",
+          "cachedValue": "1"
+        },
+        "Samba-Sharepoint Migration!I4": {
+          "value": "Stacy relayed Samuel's request to stop user access or updates to the Contracts & Rates Samba folders. The control is required while SharePoint validation and cutover are finalized.",
+          "cachedValue": "Stacy relayed Samuel's request to stop user access or updates to the Contracts & Rates Samba folders. The control is required while SharePoint validation and cutover are finalized."
+        },
+        "Samba-Sharepoint Migration!J4": {
+          "value": "Confirm the approved access model, make the legacy folder read-only, notify affected users, monitor attempted writes, and document the effective date and rollback owner.",
+          "cachedValue": "Confirm the approved access model, make the legacy folder read-only, notify affected users, monitor attempted writes, and document the effective date and rollback owner."
+        }
+      }
+    }
+  ],
+  "priorFindingCellRechecks": [
+    {
+      "cells": {
+        "Infrastructure & Cloud!C17": {
+          "value": "Migration remains active / server placement, cleanup and facilities dependencies open",
+          "cachedValue": "Migration remains active / server placement, cleanup and facilities dependencies open"
+        },
+        "Infrastructure & Cloud!D17": {
+          "value": "Amber",
+          "cachedValue": "Amber"
+        },
+        "Infrastructure & Cloud!G17": {
+          "value": "0.55",
+          "cachedValue": "0.55"
+        },
+        "Infrastructure & Cloud!C19": {
+          "value": "Optimization and capacity assessment open / migration-related ISP upgrade remains on hold",
+          "cachedValue": "Optimization and capacity assessment open / migration-related ISP upgrade remains on hold"
+        },
+        "Infrastructure & Cloud!D19": {
+          "value": "Amber",
+          "cachedValue": "Amber"
+        },
+        "Infrastructure & Cloud!G19": {
+          "value": "0.65",
+          "cachedValue": "0.65"
+        },
+        "Infrastructure & Cloud!C65": {
+          "value": "Prior outage unresolved in available evidence / site now targeted for end-of-December decommission",
+          "cachedValue": "Prior outage unresolved in available evidence / site now targeted for end-of-December decommission"
+        },
+        "Infrastructure & Cloud!D65": {
+          "value": "Amber",
+          "cachedValue": "Amber"
+        },
+        "Infrastructure & Cloud!G65": {
+          "value": "0.2",
+          "cachedValue": "0.2"
+        },
+        "Infrastructure & Cloud!F65": {
+          "value": "Decommission target: end of December 2026; restoration status TBD",
+          "cachedValue": "Decommission target: end of December 2026; restoration status TBD"
+        }
+      }
+    },
+    {
+      "cells": {
+        "WCS Engineering!D7": {
+          "value": "Green",
+          "cachedValue": "Green"
+        },
+        "WCS Engineering!G7": {
+          "value": "1",
+          "cachedValue": "1"
+        },
+        "WCS Engineering!M7": {
+          "value": "Close at 100% and track any printer enhancement separately.",
+          "cachedValue": "Close at 100% and track any printer enhancement separately."
+        },
+        "WCS Engineering!D11": {
+          "value": "Green",
+          "cachedValue": "Green"
+        },
+        "WCS Engineering!G11": {
+          "value": "1",
+          "cachedValue": "1"
+        },
+        "WCS Engineering!M11": {
+          "value": "Close IT scope at 100% and confirm a separate owner for any post-transfer work.",
+          "cachedValue": "Close IT scope at 100% and confirm a separate owner for any post-transfer work."
+        },
+        "WCS Engineering!G12": {
+          "value": "0.25",
+          "cachedValue": "0.25"
+        }
+      }
+    },
+    {
+      "cells": {
+        "IoT!A1": {
+          "value": "IOT-RELATED PROJECTS & TASKS",
+          "cachedValue": "IOT-RELATED PROJECTS & TASKS"
+        },
+        "IoT!A2": {
+          "value": "Team Lead: Yabin Liu",
+          "cachedValue": "Team Lead: Yabin Liu"
+        }
+      }
+    }
+  ],
+  "imageParts": [],
+  "cellimagesParts": [],
+  "zipIntegrity": "PASS",
+  "dateMentionsOutsideWeek22To28Nov": [
+    {
+      "cell": "IT Security!N5",
+      "date": "2026-11-06",
+      "sourceToken": "06-Nov-2026",
+      "value": "Uploaded IT_Project_Roadmap_2026.xlsx; baseline supplied 06-Nov-2026; no newer completion evidence supplied for this workstream. Original 100% not validated against narrative; replacement numeric percentage not supplied. Amber is reviewer assessment, not an owner-confirmed RAG update. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "IT Security!N6",
+      "date": "2026-11-06",
+      "sourceToken": "06-Nov-2026",
+      "value": "IT Network Team Meeting Notes, 11-Sep-2026 PST; baseline supplied 06-Nov-2026; no newer completion evidence supplied for this workstream. Baseline 90% retained, not independently remeasured; Amber is reviewer assessment due to unresolved administrator MFA design. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "IT Security!N6",
+      "date": "2026-09-11",
+      "sourceToken": "11-Sep-2026",
+      "value": "IT Network Team Meeting Notes, 11-Sep-2026 PST; baseline supplied 06-Nov-2026; no newer completion evidence supplied for this workstream. Baseline 90% retained, not independently remeasured; Amber is reviewer assessment due to unresolved administrator MFA design. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "IT Security!N7",
+      "date": "2026-11-06",
+      "sourceToken": "06-Nov-2026",
+      "value": "IT Network Team Meeting Notes, 11-Sep-2026 PST; Ticket 23527; baseline supplied 06-Nov-2026; no newer completion evidence supplied for this workstream. Original 100% not validated against narrative; replacement numeric percentage not supplied. Amber is reviewer assessment, not an owner-confirmed RAG update. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "IT Security!N7",
+      "date": "2026-09-11",
+      "sourceToken": "11-Sep-2026",
+      "value": "IT Network Team Meeting Notes, 11-Sep-2026 PST; Ticket 23527; baseline supplied 06-Nov-2026; no newer completion evidence supplied for this workstream. Original 100% not validated against narrative; replacement numeric percentage not supplied. Amber is reviewer assessment, not an owner-confirmed RAG update. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "IT Security!N8",
+      "date": "2026-11-06",
+      "sourceToken": "06-Nov-2026",
+      "value": "IT Network Team Meeting Notes, 11-Sep-2026 PST; baseline supplied 06-Nov-2026; no newer completion evidence supplied for this workstream. Original 100% not validated against narrative; replacement numeric percentage not supplied. Amber is reviewer assessment, not an owner-confirmed RAG update. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "IT Security!N8",
+      "date": "2026-09-11",
+      "sourceToken": "11-Sep-2026",
+      "value": "IT Network Team Meeting Notes, 11-Sep-2026 PST; baseline supplied 06-Nov-2026; no newer completion evidence supplied for this workstream. Original 100% not validated against narrative; replacement numeric percentage not supplied. Amber is reviewer assessment, not an owner-confirmed RAG update. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "IT Security!N9",
+      "date": "2026-11-06",
+      "sourceToken": "06-Nov-2026",
+      "value": "IT Network Team Meeting Notes, 11-Sep-2026 PST; baseline supplied 06-Nov-2026; no newer completion evidence supplied for this workstream. Original 100% not validated against narrative; replacement numeric percentage not supplied. Amber is reviewer assessment, not an owner-confirmed RAG update. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "IT Security!N9",
+      "date": "2026-09-11",
+      "sourceToken": "11-Sep-2026",
+      "value": "IT Network Team Meeting Notes, 11-Sep-2026 PST; baseline supplied 06-Nov-2026; no newer completion evidence supplied for this workstream. Original 100% not validated against narrative; replacement numeric percentage not supplied. Amber is reviewer assessment, not an owner-confirmed RAG update. Percentage is a program-management estimate based on documented completed and open gates as of 23-Nov-2026.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "IT Security!E10",
+      "date": "2026-08-27",
+      "sourceToken": "2026-08-27",
+      "value": "2026-08-27",
+      "context": "Start date"
+    },
+    {
+      "cell": "IT Security!I10",
+      "date": "2026-09-14",
+      "sourceToken": "14-Sep-2026",
+      "value": "All 138 tasks are complete and were submitted on 14-Sep-2026 for initial review; no current risks were identified.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "IT Security!N10",
+      "date": "2026-11-06",
+      "sourceToken": "06-Nov-2026",
+      "value": "IT Network Team Meeting Notes, 11-Sep-2026 PST; submission update 14-Sep-2026; baseline supplied 06-Nov-2026. Completion is assessed at 95% because 138/138 tasks were submitted, while final reviewer acceptance remains pending.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "IT Security!N10",
+      "date": "2026-09-11",
+      "sourceToken": "11-Sep-2026",
+      "value": "IT Network Team Meeting Notes, 11-Sep-2026 PST; submission update 14-Sep-2026; baseline supplied 06-Nov-2026. Completion is assessed at 95% because 138/138 tasks were submitted, while final reviewer acceptance remains pending.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "IT Security!N10",
+      "date": "2026-09-14",
+      "sourceToken": "14-Sep-2026",
+      "value": "IT Network Team Meeting Notes, 11-Sep-2026 PST; submission update 14-Sep-2026; baseline supplied 06-Nov-2026. Completion is assessed at 95% because 138/138 tasks were submitted, while final reviewer acceptance remains pending.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "IT Security!F11",
+      "date": "2026-11-30",
+      "sourceToken": "30-Nov-2026",
+      "value": "30-Nov-2026 target \u2014 conditional; Linker due 31-Dec-2026",
+      "context": "Delivery estimate"
+    },
+    {
+      "cell": "IT Security!F11",
+      "date": "2026-12-31",
+      "sourceToken": "31-Dec-2026",
+      "value": "30-Nov-2026 target \u2014 conditional; Linker due 31-Dec-2026",
+      "context": "Delivery estimate"
+    },
+    {
+      "cell": "IT Security!F12",
+      "date": "2026-12-31",
+      "sourceToken": "31-Dec-2026",
+      "value": "31-Dec-2026 target \u2014 remaining work may extend",
+      "context": "Delivery estimate"
+    },
+    {
+      "cell": "IT Security!E15",
+      "date": "2026-11-10",
+      "sourceToken": "2026-11-10",
+      "value": "2026-11-10",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E2",
+      "date": "2026-08-07",
+      "sourceToken": "2026-08-07",
+      "value": "2026-08-07",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N2",
+      "date": "2026-10-11",
+      "sourceToken": "11-Oct-2026",
+      "value": "QTS Suwanee Reactivation: Status and Next Steps email, 11-Oct-2026 PST. Stacy confirmed the LSO contract transfer is signed; operational readiness remains pending equipment, security/recovery, deployment, and site-readiness decisions. | Review: no newer directly applicable evidence in the six supplied references; baseline facts not independently revalidated. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E3",
+      "date": "2026-08-17",
+      "sourceToken": "2026-08-17",
+      "value": "2026-08-17",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N3",
+      "date": "2026-10-11",
+      "sourceToken": "11-Oct-2026",
+      "value": "QTS Suwanee Reactivation: Status and Next Steps email, 11-Oct-2026 PST. Proposed scope: domain controllers, HikCentral, selected application servers, and potential secondary business-continuity services; Proxmox VE assessment follows equipment verification. | Review: no newer directly applicable evidence in the six supplied references; baseline facts not independently revalidated. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E4",
+      "date": "2026-09-24",
+      "sourceToken": "2026-09-24",
+      "value": "2026-09-24",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!I4",
+      "date": "2026-09-24",
+      "sourceToken": "2026-09-24",
+      "value": "AT&T installed the 100 Mbps circuit on 2026-09-24. Erik reported the final IT network connection still pending on 2026-11-22. Everett was expected to travel over the weekend to complete the onsite work, but acceptance was not confirmed at the 2026-11-23 checkpoint.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E10",
+      "date": "2026-11-20",
+      "sourceToken": "2026-11-20",
+      "value": "2026-11-20",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!I10",
+      "date": "2026-11-20",
+      "sourceToken": "2026-11-20",
+      "value": "Mahan completed the 2026-11-20 site assessment. The old second-floor Aruba AP and first-floor UniFi unit are planned for replacement with UniFi U7 Pro Max APs. Both second-floor switches have uplinks but are not passing DHCP and require reset and reconfiguration. Port 16 takes at least 15 seconds to obtain an IP address. Approximately 20 incoming users depend on this area.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N10",
+      "date": "2026-11-20",
+      "sourceToken": "2026-11-20",
+      "value": "Alessandro server-room site report dated 2026-11-20; IT Operations Checkpoint dated 2026-11-20 PST.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N18",
+      "date": "2026-10-13",
+      "sourceToken": "13-Oct-2026",
+      "value": "BP Relocation Notes, 13-Oct-2026 PST; prior Walnut Wi-Fi record. | Update evidence: S1. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N20",
+      "date": "2026-09-11",
+      "sourceToken": "11-Sep-2026",
+      "value": "IT Network Team Meeting Notes, 11-Sep-2026 PST | Update evidence: S1. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log. | Corrected internally contradictory completion/status; no later closure evidence.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E21",
+      "date": "2026-11-20",
+      "sourceToken": "2026-11-20",
+      "value": "2026-11-20",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N21",
+      "date": "2026-11-20",
+      "sourceToken": "2026-11-20",
+      "value": "Alessandro server-room site report dated 2026-11-20; IT Operations Checkpoint dated 2026-11-20; Site Operations Checkpoint dated 2026-11-23 PST.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E22",
+      "date": "2026-09-08",
+      "sourceToken": "2026-09-08",
+      "value": "2026-09-08",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!F22",
+      "date": "2026-10-30",
+      "sourceToken": "2026-10-30",
+      "value": "2026-10-30",
+      "context": "Delivery estimate"
+    },
+    {
+      "cell": "Infrastructure & Cloud!I22",
+      "date": "2026-10-30",
+      "sourceToken": "30-Oct-2026",
+      "value": "Mahan replaced the Gateway-Pro at 2131 Willow with a new device on 30-Oct-2026 and upgraded the uplink from RJ45 to 10G SFP+. The site was reported fully operational. The replacement addresses the internet-recovery issue reported after power interruptions.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N22",
+      "date": "2026-10-30",
+      "sourceToken": "30-Oct-2026",
+      "value": "RE: Follow-Up: Affected USG Gateways and Replacement Priorities email, 30-Oct-2026 PST. | Review: no newer directly applicable evidence in the six supplied references; baseline facts not independently revalidated. | Completion: 100% retained for the documented implementation/restoration/resolution milestone only; residual follow-up remains as described.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E23",
+      "date": "2026-10-13",
+      "sourceToken": "2026-10-13",
+      "value": "2026-10-13",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N23",
+      "date": "2026-10-16",
+      "sourceToken": "16-Oct-2026",
+      "value": "Joliet Network, Wi-Fi & Workstation Assessment email thread, latest 16-Oct-2026 PST. | Overlap: #23; retain source history; do not sum as independent scope. | Update evidence: S1. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E25",
+      "date": "2026-09-21",
+      "sourceToken": "2026-09-21",
+      "value": "2026-09-21",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N25",
+      "date": "2026-09-11",
+      "sourceToken": "11-Sep-2026",
+      "value": "IT Network Team Meeting Notes, 11-Sep-2026 PST | Update evidence: S1. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E28",
+      "date": "2026-10-09",
+      "sourceToken": "2026-10-09",
+      "value": "2026-10-09",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N28",
+      "date": "2026-11-20",
+      "sourceToken": "2026-11-20",
+      "value": "IT Infrastructure and Site Operations Checkpoint as of 2026-11-23; Alessandro site report dated 2026-11-20.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N29",
+      "date": "2026-11-20",
+      "sourceToken": "2026-11-20",
+      "value": "IT Operations Checkpoint dated 2026-11-20 PST.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N33",
+      "date": "2026-10-23",
+      "sourceToken": "23-Oct-2026",
+      "value": "Infrastructure meeting follow-up, updated 23-Oct-2026 PST. | Review: no newer directly applicable evidence in the six supplied references; baseline facts not independently revalidated. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E34",
+      "date": "2026-10-02",
+      "sourceToken": "2026-10-02",
+      "value": "2026-10-02",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N34",
+      "date": "2026-10-02",
+      "sourceToken": "2-Oct-2026",
+      "value": "Network, Relocation, and Help Desk meeting notes, 2-Oct-2026 PST. | Review: no newer directly applicable evidence in the six supplied references; baseline facts not independently revalidated. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E35",
+      "date": "2026-10-13",
+      "sourceToken": "2026-10-13",
+      "value": "2026-10-13",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N35",
+      "date": "2026-11-06",
+      "sourceToken": "06-Nov-2026",
+      "value": "IT Infrastructure Team Checkpoint, 06-Nov-2026 PST. | Update evidence: S2, S5. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E36",
+      "date": "2026-10-16",
+      "sourceToken": "2026-10-16",
+      "value": "2026-10-16",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N36",
+      "date": "2026-10-29",
+      "sourceToken": "29-Oct-2026",
+      "value": "Buena Park IT Relocation Readiness Status and Next Steps email, 29-Oct-2026; IT Infrastructure and Network Meeting Notes, 30-Oct-2026 PST. | Update evidence: S2, S5, S1. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied. | RAG aligned to the existing explicit Red management instruction.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N36",
+      "date": "2026-10-30",
+      "sourceToken": "30-Oct-2026",
+      "value": "Buena Park IT Relocation Readiness Status and Next Steps email, 29-Oct-2026; IT Infrastructure and Network Meeting Notes, 30-Oct-2026 PST. | Update evidence: S2, S5, S1. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied. | RAG aligned to the existing explicit Red management instruction.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N37",
+      "date": "2026-10-14",
+      "sourceToken": "14-Oct-2026",
+      "value": "IT Network Team Meeting Notes, 16-Oct-2026 PST; IT Infrastructure Update email, 14-Oct-2026 PST. | Overlap: #37; retain source history; do not sum as independent scope. | Update evidence: S1. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N37",
+      "date": "2026-10-16",
+      "sourceToken": "16-Oct-2026",
+      "value": "IT Network Team Meeting Notes, 16-Oct-2026 PST; IT Infrastructure Update email, 14-Oct-2026 PST. | Overlap: #37; retain source history; do not sum as independent scope. | Update evidence: S1. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E39",
+      "date": "2026-10-02",
+      "sourceToken": "2026-10-02",
+      "value": "2026-10-02",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N39",
+      "date": "2026-10-23",
+      "sourceToken": "23-Oct-2026",
+      "value": "Infrastructure meeting follow-up, updated 23-Oct-2026 PST. | Review: no newer directly applicable evidence in the six supplied references; baseline facts not independently revalidated. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E40",
+      "date": "2026-10-02",
+      "sourceToken": "2026-10-02",
+      "value": "2026-10-02",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N40",
+      "date": "2026-10-02",
+      "sourceToken": "2-Oct-2026",
+      "value": "Network, Relocation, and Help Desk meeting notes, 2-Oct-2026 PST. | Update evidence: S4. | Completion: not quantifiable from supplied evidence; original value (if any) retained in review/log. | Corrected internally contradictory completion/status; no later closure evidence.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N41",
+      "date": "2026-11-08",
+      "sourceToken": "08-Nov-2026",
+      "value": "Project Updates as of 08-Nov-2026. | Update evidence: S3. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied. | Red is reviewer risk assessment, not a quoted confirmed incident severity.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N42",
+      "date": "2026-11-08",
+      "sourceToken": "08-Nov-2026",
+      "value": "Project Updates as of 08-Nov-2026. | Update evidence: S3. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E45",
+      "date": "2026-10-04",
+      "sourceToken": "2026-10-04",
+      "value": "2026-10-04",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E46",
+      "date": "2026-10-04",
+      "sourceToken": "2026-10-04",
+      "value": "2026-10-04",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N46",
+      "date": "2026-11-08",
+      "sourceToken": "08-Nov-2026",
+      "value": "Project Updates as of 08-Nov-2026. | Update evidence: S3. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!I48",
+      "date": "2026-08-21",
+      "sourceToken": "2026-08-21",
+      "value": "The Douglasville disconnect was placed on 2026-08-21. The modem was sent to the new LaGrange location; David will arrange return when the dispatched Atlanta technician is onsite.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N49",
+      "date": "2026-11-08",
+      "sourceToken": "08-Nov-2026",
+      "value": "Project Updates as of 08-Nov-2026. | Update evidence: S3. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E50",
+      "date": "2026-10-04",
+      "sourceToken": "2026-10-04",
+      "value": "2026-10-04",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N50",
+      "date": "2026-11-08",
+      "sourceToken": "08-Nov-2026",
+      "value": "Project Updates as of 08-Nov-2026. | Review: no newer directly applicable evidence in the six supplied references; baseline facts not independently revalidated. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E51",
+      "date": "2026-10-04",
+      "sourceToken": "2026-10-04",
+      "value": "2026-10-04",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N51",
+      "date": "2026-11-08",
+      "sourceToken": "08-Nov-2026",
+      "value": "Project Updates as of 08-Nov-2026. | Review: no newer directly applicable evidence in the six supplied references; baseline facts not independently revalidated. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E52",
+      "date": "2026-10-09",
+      "sourceToken": "2026-10-09",
+      "value": "2026-10-09",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N52",
+      "date": "2026-11-19",
+      "sourceToken": "2026-11-19",
+      "value": "M-Theory server relocation email through 2026-11-19; IT Operations Checkpoint dated 2026-11-20; Site Operations Checkpoint dated 2026-11-23.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N52",
+      "date": "2026-11-20",
+      "sourceToken": "2026-11-20",
+      "value": "M-Theory server relocation email through 2026-11-19; IT Operations Checkpoint dated 2026-11-20; Site Operations Checkpoint dated 2026-11-23.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E53",
+      "date": "2026-10-29",
+      "sourceToken": "2026-10-29",
+      "value": "2026-10-29",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N53",
+      "date": "2026-11-19",
+      "sourceToken": "2026-11-19",
+      "value": "M-Theory server relocation email through 2026-11-19.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E54",
+      "date": "2026-10-09",
+      "sourceToken": "2026-10-09",
+      "value": "2026-10-09",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E55",
+      "date": "2026-11-20",
+      "sourceToken": "2026-11-20",
+      "value": "2026-11-20",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N55",
+      "date": "2026-11-20",
+      "sourceToken": "2026-11-20",
+      "value": "Alessandro site report dated 2026-11-20; IT Operations Checkpoint dated 2026-11-20; Site Operations Checkpoint dated 2026-11-23 PST.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E56",
+      "date": "2026-10-21",
+      "sourceToken": "2026-10-21",
+      "value": "2026-10-21",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N56",
+      "date": "2026-10-30",
+      "sourceToken": "30-Oct-2026",
+      "value": "IT Infrastructure and Network Meeting Notes, 30-Oct-2026 PST; previous Heacock bridge readiness record. | Update evidence: S1. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E57",
+      "date": "2026-10-09",
+      "sourceToken": "2026-10-09",
+      "value": "2026-10-09",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E58",
+      "date": "2026-10-09",
+      "sourceToken": "2026-10-09",
+      "value": "2026-10-09",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N58",
+      "date": "2026-10-09",
+      "sourceToken": "09-Oct-2026",
+      "value": "IT Network Team Meeting Notes, 09-Oct-2026 PST. | Review: no newer directly applicable evidence in the six supplied references; baseline facts not independently revalidated. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E59",
+      "date": "2026-10-09",
+      "sourceToken": "2026-10-09",
+      "value": "2026-10-09",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N59",
+      "date": "2026-10-09",
+      "sourceToken": "09-Oct-2026",
+      "value": "IT Network Team Meeting Notes, 09-Oct-2026 PST. | Review: no newer directly applicable evidence in the six supplied references; baseline facts not independently revalidated. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E60",
+      "date": "2026-10-12",
+      "sourceToken": "2026-10-12",
+      "value": "2026-10-12",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N60",
+      "date": "2026-10-12",
+      "sourceToken": "12-Oct-2026",
+      "value": "Attached email thread: Gentle Follow Up Request for Disaster Recovery and Contingency Plan / Customer Support Outage Contingency Plan; latest status reviewed 12-Oct-2026. | Review: no newer directly applicable evidence in the six supplied references; baseline facts not independently revalidated. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E61",
+      "date": "2026-10-12",
+      "sourceToken": "2026-10-12",
+      "value": "2026-10-12",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N61",
+      "date": "2026-10-12",
+      "sourceToken": "12-Oct-2026",
+      "value": "Attached email thread: MS Teams Meeting Invites to External Customers; latest status reviewed 12-Oct-2026. | Review: no newer directly applicable evidence in the six supplied references; baseline facts not independently revalidated. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E62",
+      "date": "2026-10-16",
+      "sourceToken": "2026-10-16",
+      "value": "2026-10-16",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N62",
+      "date": "2026-10-13",
+      "sourceToken": "13-Oct-2026",
+      "value": "IT Network Team Meeting Notes, 16-Oct-2026 PST; BP Relocation Notes, 13-Oct-2026 PST. | Overlap: #62; retain source history; do not sum as independent scope. | Update evidence: S1. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied. | RAG aligned to the existing explicit Red management instruction.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N62",
+      "date": "2026-10-16",
+      "sourceToken": "16-Oct-2026",
+      "value": "IT Network Team Meeting Notes, 16-Oct-2026 PST; BP Relocation Notes, 13-Oct-2026 PST. | Overlap: #62; retain source history; do not sum as independent scope. | Update evidence: S1. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied. | RAG aligned to the existing explicit Red management instruction.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E63",
+      "date": "2026-10-16",
+      "sourceToken": "2026-10-16",
+      "value": "2026-10-16",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E64",
+      "date": "2026-10-14",
+      "sourceToken": "2026-10-14",
+      "value": "2026-10-14",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E65",
+      "date": "2026-10-23",
+      "sourceToken": "2026-10-23",
+      "value": "2026-10-23",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E66",
+      "date": "2026-10-23",
+      "sourceToken": "2026-10-23",
+      "value": "2026-10-23",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E67",
+      "date": "2026-10-23",
+      "sourceToken": "2026-10-23",
+      "value": "2026-10-23",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E68",
+      "date": "2026-10-23",
+      "sourceToken": "2026-10-23",
+      "value": "2026-10-23",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!F68",
+      "date": "2026-11-30",
+      "sourceToken": "2026-11-30",
+      "value": "Tentative target: end of following week or 2026-11-30",
+      "context": "Delivery estimate"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N68",
+      "date": "2026-11-20",
+      "sourceToken": "2026-11-20",
+      "value": "IT Infrastructure and Site Operations Checkpoint as of 2026-11-23; IT Operations Checkpoint dated 2026-11-20 PST.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E69",
+      "date": "2026-10-23",
+      "sourceToken": "2026-10-23",
+      "value": "2026-10-23",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N69",
+      "date": "2026-10-23",
+      "sourceToken": "23-Oct-2026",
+      "value": "Infrastructure meeting follow-up, updated 23-Oct-2026 PST. | Update evidence: S4. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E70",
+      "date": "2026-10-21",
+      "sourceToken": "2026-10-21",
+      "value": "2026-10-21",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N70",
+      "date": "2026-11-06",
+      "sourceToken": "06-Nov-2026",
+      "value": "IT Infrastructure Team Checkpoint, 06-Nov-2026 PST. | Review: no newer directly applicable evidence in the six supplied references; baseline facts not independently revalidated. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E71",
+      "date": "2026-10-21",
+      "sourceToken": "2026-10-21",
+      "value": "2026-10-21",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!I71",
+      "date": "2026-10-30",
+      "sourceToken": "30-Oct-2026",
+      "value": "The earlier target was Memphis delivery on 30-Oct-2026. In the 30-Oct meeting, David reported that Transportation had not yet provided the shipment PRO number, preventing Jane\u2019s team from tracking the delivery. Confirmed delivery, receiver, shipment condition, completeness, and battery-handling evidence are not documented.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N71",
+      "date": "2026-10-30",
+      "sourceToken": "30-Oct-2026",
+      "value": "IT Infrastructure and Network Meeting Notes, 30-Oct-2026 PST; previous Memphis AGV shipment record. | Review: no newer directly applicable evidence in the six supplied references; baseline facts not independently revalidated. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E72",
+      "date": "2026-10-29",
+      "sourceToken": "2026-10-29",
+      "value": "2026-10-29",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N72",
+      "date": "2026-11-06",
+      "sourceToken": "06-Nov-2026",
+      "value": "IT Infrastructure Team Checkpoint, 06-Nov-2026 PST; existing gateway program record. | Review: no newer directly applicable evidence in the six supplied references; baseline facts not independently revalidated. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E73",
+      "date": "2026-10-30",
+      "sourceToken": "2026-10-30",
+      "value": "2026-10-30",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N73",
+      "date": "2026-11-20",
+      "sourceToken": "2026-11-20",
+      "value": "IT Operations Checkpoint dated 2026-11-20 PST.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E74",
+      "date": "2026-10-30",
+      "sourceToken": "2026-10-30",
+      "value": "2026-10-30",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E75",
+      "date": "2026-10-30",
+      "sourceToken": "2026-10-30",
+      "value": "2026-10-30",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N75",
+      "date": "2026-10-30",
+      "sourceToken": "30-Oct-2026",
+      "value": "IT Infrastructure and Network Meeting Notes, 30-Oct-2026 PST; Ticket 26450. | Review: no newer directly applicable evidence in the six supplied references; baseline facts not independently revalidated. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E76",
+      "date": "2026-10-30",
+      "sourceToken": "2026-10-30",
+      "value": "2026-10-30",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!F76",
+      "date": "2026-11-06",
+      "sourceToken": "2026-11-06",
+      "value": "2026-11-06",
+      "context": "Delivery estimate"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N76",
+      "date": "2026-11-06",
+      "sourceToken": "06-Nov-2026",
+      "value": "IT Infrastructure Team Checkpoint, 06-Nov-2026 PST. | Review: no newer directly applicable evidence in the six supplied references; baseline facts not independently revalidated. | Completion: 100% retained for the documented implementation/restoration/resolution milestone only; residual follow-up remains as described.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E77",
+      "date": "2026-10-30",
+      "sourceToken": "2026-10-30",
+      "value": "2026-10-30",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E78",
+      "date": "2026-10-30",
+      "sourceToken": "2026-10-30",
+      "value": "2026-10-30",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N78",
+      "date": "2026-10-29",
+      "sourceToken": "29-Oct-2026",
+      "value": "Buena Park IT Relocation Readiness Status and Next Steps email, 29-Oct-2026; IT Infrastructure and Network Meeting Notes, 30-Oct-2026 PST. | Update evidence: S5. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N78",
+      "date": "2026-10-30",
+      "sourceToken": "30-Oct-2026",
+      "value": "Buena Park IT Relocation Readiness Status and Next Steps email, 29-Oct-2026; IT Infrastructure and Network Meeting Notes, 30-Oct-2026 PST. | Update evidence: S5. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E79",
+      "date": "2026-11-06",
+      "sourceToken": "2026-11-06",
+      "value": "2026-11-06",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N79",
+      "date": "2026-11-06",
+      "sourceToken": "06-Nov-2026",
+      "value": "IT Infrastructure Team Checkpoint, 06-Nov-2026 PST. | Review: no newer directly applicable evidence in the six supplied references; baseline facts not independently revalidated. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E80",
+      "date": "2026-11-06",
+      "sourceToken": "2026-11-06",
+      "value": "2026-11-06",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N80",
+      "date": "2026-11-06",
+      "sourceToken": "06-Nov-2026",
+      "value": "IT Infrastructure Team Checkpoint, 06-Nov-2026 PST. | Update evidence: S2, S5. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E81",
+      "date": "2026-11-06",
+      "sourceToken": "2026-11-06",
+      "value": "2026-11-06",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E82",
+      "date": "2026-11-06",
+      "sourceToken": "2026-11-06",
+      "value": "2026-11-06",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E83",
+      "date": "2026-11-06",
+      "sourceToken": "2026-11-06",
+      "value": "2026-11-06",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E84",
+      "date": "2026-11-06",
+      "sourceToken": "2026-11-06",
+      "value": "2026-11-06",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N84",
+      "date": "2026-11-06",
+      "sourceToken": "06-Nov-2026",
+      "value": "IT Infrastructure Team Checkpoint, 06-Nov-2026 PST. | Review: no newer directly applicable evidence in the six supplied references; baseline facts not independently revalidated. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E85",
+      "date": "2026-11-06",
+      "sourceToken": "2026-11-06",
+      "value": "2026-11-06",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N85",
+      "date": "2026-11-06",
+      "sourceToken": "06-Nov-2026",
+      "value": "IT Infrastructure Team Checkpoint, 06-Nov-2026 PST. | Review: no newer directly applicable evidence in the six supplied references; baseline facts not independently revalidated. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E86",
+      "date": "2026-11-06",
+      "sourceToken": "2026-11-06",
+      "value": "2026-11-06",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N86",
+      "date": "2026-11-06",
+      "sourceToken": "06-Nov-2026",
+      "value": "IT Infrastructure Team Checkpoint, 06-Nov-2026 PST; IT Infrastructure and Project Planning Meeting Notes. | Update evidence: S4. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E87",
+      "date": "2026-11-06",
+      "sourceToken": "2026-11-06",
+      "value": "2026-11-06",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!F87",
+      "date": "2026-11-30",
+      "sourceToken": "2026-11-30",
+      "value": "Tacoma hard deadline 2026-11-30; Sparks end of December; Houston date TBD",
+      "context": "Delivery estimate"
+    },
+    {
+      "cell": "Infrastructure & Cloud!I87",
+      "date": "2026-11-30",
+      "sourceToken": "2026-11-30",
+      "value": "Tacoma has a hard 2026-11-30 move-out and field decommission was scheduled to begin Monday. Sparks is targeted for end of December. Houston is expected within about 60 days, but its exact date is pending.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E88",
+      "date": "2026-11-06",
+      "sourceToken": "2026-11-06",
+      "value": "2026-11-06",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N88",
+      "date": "2026-11-06",
+      "sourceToken": "06-Nov-2026",
+      "value": "IT Infrastructure Team Checkpoint, 06-Nov-2026 PST. | Review: no newer directly applicable evidence in the six supplied references; baseline facts not independently revalidated. | Completion: baseline estimate retained, not independently verified; no correction list or earned-progress measure supplied.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Infrastructure & Cloud!F89",
+      "date": "2026-11-19",
+      "sourceToken": "2026-11-19",
+      "value": "Restored 2026-11-19; monitoring complete",
+      "context": "Delivery estimate"
+    },
+    {
+      "cell": "Infrastructure & Cloud!E90",
+      "date": "2026-11-13",
+      "sourceToken": "2026-11-13",
+      "value": "2026-11-13",
+      "context": "Start date"
+    },
+    {
+      "cell": "Infrastructure & Cloud!N90",
+      "date": "2026-11-20",
+      "sourceToken": "2026-11-20",
+      "value": "ITS-27525 Waddell email thread through 2026-11-20 PST.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "WCS Engineering!E4",
+      "date": "2026-10-08",
+      "sourceToken": "2026-10-08",
+      "value": "2026-10-08",
+      "context": "Start date"
+    },
+    {
+      "cell": "WCS Engineering!E5",
+      "date": "2026-08-06",
+      "sourceToken": "2026-08-06",
+      "value": "2026-08-06",
+      "context": "Start date"
+    },
+    {
+      "cell": "WCS Engineering!E6",
+      "date": "2026-08-31",
+      "sourceToken": "2026-08-31",
+      "value": "2026-08-31",
+      "context": "Start date"
+    },
+    {
+      "cell": "WCS Engineering!E7",
+      "date": "2026-07-31",
+      "sourceToken": "2026-07-31",
+      "value": "2026-07-31",
+      "context": "Start date"
+    },
+    {
+      "cell": "WCS Engineering!E8",
+      "date": "2026-06-15",
+      "sourceToken": "2026-06-15",
+      "value": "2026-06-15",
+      "context": "Start date"
+    },
+    {
+      "cell": "WCS Engineering!N8",
+      "date": "2026-11-21",
+      "sourceToken": "21-Nov-2026",
+      "value": "WCS Engineering Project Update, Brant Ji, 21-Nov-2026; Final Project Checkpoint, Anuj, 23-Nov-2026.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "WCS Engineering!E9",
+      "date": "2026-09-25",
+      "sourceToken": "2026-09-25",
+      "value": "2026-09-25",
+      "context": "Start date"
+    },
+    {
+      "cell": "WCS Engineering!E10",
+      "date": "2026-11-06",
+      "sourceToken": "2026-11-06",
+      "value": "2026-11-06",
+      "context": "Start date"
+    },
+    {
+      "cell": "WCS Engineering!E11",
+      "date": "2026-10-25",
+      "sourceToken": "2026-10-25",
+      "value": "2026-10-25",
+      "context": "Start date"
+    },
+    {
+      "cell": "WCS Engineering!I13",
+      "date": "2026-12-13",
+      "sourceToken": "13-Dec-2026",
+      "value": "Robert's onsite visit is expected around 13-Dec-2026, with a possible stay through February. Abhijeet is expected to be on leave from late January through mid-February. Anuj is considering leave from mid-February through month-end, subject to confirmation.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "WCS Engineering!E14",
+      "date": "2026-10-22",
+      "sourceToken": "2026-10-22",
+      "value": "2026-10-22",
+      "context": "Start date"
+    },
+    {
+      "cell": "IT Compliance Program!C2",
+      "date": "2026-11-13",
+      "sourceToken": "13-Nov-2026",
+      "value": "PCI DSS v4.0.1 implementation active / SAQ-D Merchant questionnaire due 13-Nov-2026",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "IT Compliance Program!E2",
+      "date": "2026-10-30",
+      "sourceToken": "2026-10-30",
+      "value": "2026-10-30",
+      "context": "Start date"
+    },
+    {
+      "cell": "IT Compliance Program!F2",
+      "date": "2026-12-31",
+      "sourceToken": "2026-12-31",
+      "value": "2026-12-31",
+      "context": "Delivery estimate"
+    },
+    {
+      "cell": "IT Compliance Program!J2",
+      "date": "2026-11-13",
+      "sourceToken": "13-Nov-2026",
+      "value": "Complete and submit the initial SAQ-D Merchant questionnaire by 13-Nov-2026 Beijing time; obtain ATSEC review within about three business days and before 19-Nov; finalize SAQ-D by 30-Nov; assign all remaining Vanta tasks with closure dates; coordinate internal and external penetration testing; confirm year-end sign-off criteria with Victor Cui.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "IT Compliance Program!L2",
+      "date": "2026-12-31",
+      "sourceToken": "31-Dec-2026",
+      "value": "The v4.0.1 expansion created approximately 110 remaining tasks. Unassigned work, delayed questionnaire review, testing dependencies, or unclear year-end acceptance criteria may extend completion beyond 31-Dec-2026.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "IT Compliance Program!N2",
+      "date": "2026-11-09",
+      "sourceToken": "09-Nov-2026",
+      "value": "PCI DSS Project: Points of Contact and Updates, received 09-Nov-2026 PST. Completion corrected to 59% after PCI DSS v4.0.1 framework upgrade.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "IT Compliance Program!E3",
+      "date": "2026-08-03",
+      "sourceToken": "2026-08-03",
+      "value": "2026-08-03",
+      "context": "Start date"
+    },
+    {
+      "cell": "IT Compliance Program!F3",
+      "date": "2026-12-02",
+      "sourceToken": "02-Dec-2026",
+      "value": "TBD - quality review status and projected issuance window due 02-Dec-2026",
+      "context": "Delivery estimate"
+    },
+    {
+      "cell": "IT Compliance Program!I3",
+      "date": "2026-11-09",
+      "sourceToken": "09-Nov-2026",
+      "value": "Johanson\u2019s engagement record shows a 09-Nov-2026 as-of date, which Dillon is re-checking against the signed scoping form. All System Description comments and penetration-testing clarifications were answered. The final System Description entered quality review on 24-Nov-2026 and remains with the audit director. Quality review has not cleared, so formal testing has not started.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "IT Compliance Program!J3",
+      "date": "2026-12-02",
+      "sourceToken": "02-Dec-2026",
+      "value": "Dillon to provide the quality-review status and projected issuance window by 02-Dec-2026. Confirm the as-of date against the signed scoping form. After quality review clears, begin formal testing, track auditor requests and exceptions, assign remediation owners and dates, and confirm the report issuance schedule.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "IT Compliance Program!N3",
+      "date": "2026-12-01",
+      "sourceToken": "01-Dec-2026",
+      "value": "Re: Revised UNIS SOC 2 Type I System Description for Review, latest update 01-Dec-2026 PST. Overall completion remains 85%; System Description readiness is tracked separately.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "IT Compliance Program!E4",
+      "date": "2026-01-21",
+      "sourceToken": "2026-01-21",
+      "value": "2026-01-21",
+      "context": "Start date"
+    },
+    {
+      "cell": "IT Compliance Program!N4",
+      "date": "2026-10-12",
+      "sourceToken": "12-Oct-2026",
+      "value": "Adam Gentner SOC 2 strategy follow-up, updated 12-Oct-2026 PST; ITEM observation period and prior $7,500 payment record.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "IT Compliance Program!E5",
+      "date": "2026-09-02",
+      "sourceToken": "2026-09-02",
+      "value": "2026-09-02",
+      "context": "Start date"
+    },
+    {
+      "cell": "IT Compliance Program!J5",
+      "date": "2026-11-09",
+      "sourceToken": "09-Nov-2026",
+      "value": "Obtain quality-review clearance; confirm the 09-Nov-2026 as-of date against the signed scoping form; reconcile any final audit-director comments across the System Description, Vanta scope, controls, and evidence; and document the auditor-approved final scope.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "IT Compliance Program!N5",
+      "date": "2026-12-01",
+      "sourceToken": "01-Dec-2026",
+      "value": "Re: Revised UNIS SOC 2 Type I System Description for Review, responses 20-24 Nov and status update 01-Dec-2026 PST. Completion increased to 95% for scope and System Description alignment.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "IT Compliance Program!E6",
+      "date": "2026-09-02",
+      "sourceToken": "2026-09-02",
+      "value": "2026-09-02",
+      "context": "Start date"
+    },
+    {
+      "cell": "IT Compliance Program!N6",
+      "date": "2026-12-01",
+      "sourceToken": "01-Dec-2026",
+      "value": "Re: Revised UNIS SOC 2 Type I System Description for Review, latest update 01-Dec-2026 PST. Readiness retained at 97%; RAG corrected to Amber because formal testing has not started.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "IT Compliance Program!E7",
+      "date": "2026-08-03",
+      "sourceToken": "2026-08-03",
+      "value": "2026-08-03",
+      "context": "Start date"
+    },
+    {
+      "cell": "IT Compliance Program!E8",
+      "date": "2026-09-01",
+      "sourceToken": "2026-09-01",
+      "value": "2026-09-01",
+      "context": "Start date"
+    },
+    {
+      "cell": "IT Compliance Program!N8",
+      "date": "2026-10-12",
+      "sourceToken": "12-Oct-2026",
+      "value": "Adam Gentner SOC 2 strategy follow-up, updated 12-Oct-2026 PST.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "IT Compliance Program!E9",
+      "date": "2026-08-03",
+      "sourceToken": "2026-08-03",
+      "value": "2026-08-03",
+      "context": "Start date"
+    },
+    {
+      "cell": "IT Compliance Program!E10",
+      "date": "2026-08-03",
+      "sourceToken": "2026-08-03",
+      "value": "2026-08-03",
+      "context": "Start date"
+    },
+    {
+      "cell": "IT Compliance Program!E11",
+      "date": "2026-08-03",
+      "sourceToken": "2026-08-03",
+      "value": "2026-08-03",
+      "context": "Start date"
+    },
+    {
+      "cell": "IT Compliance Program!E12",
+      "date": "2026-08-03",
+      "sourceToken": "2026-08-03",
+      "value": "2026-08-03",
+      "context": "Start date"
+    },
+    {
+      "cell": "IT Compliance Program!E13",
+      "date": "2026-09-15",
+      "sourceToken": "2026-09-15",
+      "value": "2026-09-15",
+      "context": "Start date"
+    },
+    {
+      "cell": "IT Compliance Program!N13",
+      "date": "2026-12-01",
+      "sourceToken": "01-Dec-2026",
+      "value": "Re: Revised UNIS SOC 2 Type I System Description for Review, latest update 01-Dec-2026 PST. Completion corrected to 90% for administrative and readiness gates; testing and reporting remain open.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "IT Compliance Program!E14",
+      "date": "2026-09-10",
+      "sourceToken": "2026-09-10",
+      "value": "2026-09-10",
+      "context": "Start date"
+    },
+    {
+      "cell": "IT Compliance Program!N14",
+      "date": "2026-09-11",
+      "sourceToken": "11-Sep-2026",
+      "value": "IT Network Team Meeting Notes, 11-Sep-2026 PST",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "IT Compliance Program!E16",
+      "date": "2026-09-18",
+      "sourceToken": "2026-09-18",
+      "value": "2026-09-18",
+      "context": "Start date"
+    },
+    {
+      "cell": "IT Compliance Program!E17",
+      "date": "2026-09-21",
+      "sourceToken": "2026-09-21",
+      "value": "2026-09-21",
+      "context": "Start date"
+    },
+    {
+      "cell": "IT Compliance Program!N17",
+      "date": "2026-10-29",
+      "sourceToken": "29-Oct-2026",
+      "value": "UNIS SOC 2 Status Update, 29-Oct-2026 PST; existing Vanta renewal and payment-reconciliation records.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "IT Compliance Program!E18",
+      "date": "2026-10-21",
+      "sourceToken": "2026-10-21",
+      "value": "2026-10-21",
+      "context": "Start date"
+    },
+    {
+      "cell": "IT Compliance Program!I18",
+      "date": "2026-10-28",
+      "sourceToken": "28-Oct-2026",
+      "value": "Robert defined the review agenda and expected outcome. Stacy confirmed availability on 28-Oct-2026 from 11:00 AM to 1:00 PM PST after the original 27-Oct window did not align with Anthony\u2019s schedule. The final meeting time is not yet confirmed in the email thread.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "IT Compliance Program!N18",
+      "date": "2026-10-22",
+      "sourceToken": "22-Oct-2026",
+      "value": "Re: UNIS & ITEM Vanta December 2026 Contract Renewal Review, updated 22-Oct-2026 PST.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "UNIS.CO Email & Ticketing!E2",
+      "date": "2026-08-06",
+      "sourceToken": "2026-08-06",
+      "value": "2026-08-06",
+      "context": "Start date"
+    },
+    {
+      "cell": "UNIS.CO Email & Ticketing!N2",
+      "date": "2026-10-20",
+      "sourceToken": "20-Oct-2026",
+      "value": "Re: Teams Meeting Invites to External Customers thread, updated through 20-Oct-2026 PST.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "UNIS.CO Email & Ticketing!E3",
+      "date": "2026-08-06",
+      "sourceToken": "2026-08-06",
+      "value": "2026-08-06",
+      "context": "Start date"
+    },
+    {
+      "cell": "UNIS.CO Email & Ticketing!N3",
+      "date": "2026-09-08",
+      "sourceToken": "8-Sep-2026",
+      "value": "Email thread: allowlist and external-domain validation updates through 8-Sep-2026",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "UNIS.CO Email & Ticketing!E4",
+      "date": "2026-08-06",
+      "sourceToken": "2026-08-06",
+      "value": "2026-08-06",
+      "context": "Start date"
+    },
+    {
+      "cell": "UNIS.CO Email & Ticketing!E5",
+      "date": "2026-08-31",
+      "sourceToken": "2026-08-31",
+      "value": "2026-08-31",
+      "context": "Start date"
+    },
+    {
+      "cell": "UNIS.CO Email & Ticketing!E6",
+      "date": "2026-09-01",
+      "sourceToken": "2026-09-01",
+      "value": "2026-09-01",
+      "context": "Start date"
+    },
+    {
+      "cell": "UNIS.CO Email & Ticketing!N6",
+      "date": "2026-10-19",
+      "sourceToken": "19-Oct-2026",
+      "value": "Re: Unis.co Account Migration Phase II thread, updated through 19-Oct-2026 PST.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "UNIS.CO Email & Ticketing!E7",
+      "date": "2026-08-06",
+      "sourceToken": "2026-08-06",
+      "value": "2026-08-06",
+      "context": "Start date"
+    },
+    {
+      "cell": "UNIS.CO Email & Ticketing!N7",
+      "date": "2026-09-08",
+      "sourceToken": "8-Sep-2026",
+      "value": "Email thread: OTP list and validation updates through 8-Sep-2026",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "UNIS.CO Email & Ticketing!E8",
+      "date": "2026-08-06",
+      "sourceToken": "2026-08-06",
+      "value": "2026-08-06",
+      "context": "Start date"
+    },
+    {
+      "cell": "UNIS.CO Email & Ticketing!N8",
+      "date": "2026-09-08",
+      "sourceToken": "8-Sep-2026",
+      "value": "Email thread: retailer OTP and legacy-account actions through 8-Sep-2026",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "UNIS.CO Email & Ticketing!E9",
+      "date": "2026-08-31",
+      "sourceToken": "2026-08-31",
+      "value": "2026-08-31",
+      "context": "Start date"
+    },
+    {
+      "cell": "UNIS.CO Email & Ticketing!E10",
+      "date": "2026-08-06",
+      "sourceToken": "2026-08-06",
+      "value": "2026-08-06",
+      "context": "Start date"
+    },
+    {
+      "cell": "UNIS.CO Email & Ticketing!F10",
+      "date": "2026-08-31",
+      "sourceToken": "2026-08-31",
+      "value": "2026-08-31",
+      "context": "Delivery estimate"
+    },
+    {
+      "cell": "UNIS.CO Email & Ticketing!E11",
+      "date": "2026-08-31",
+      "sourceToken": "2026-08-31",
+      "value": "2026-08-31",
+      "context": "Start date"
+    },
+    {
+      "cell": "UNIS.CO Email & Ticketing!E12",
+      "date": "2026-08-31",
+      "sourceToken": "2026-08-31",
+      "value": "2026-08-31",
+      "context": "Start date"
+    },
+    {
+      "cell": "UNIS.CO Email & Ticketing!E13",
+      "date": "2026-08-06",
+      "sourceToken": "2026-08-06",
+      "value": "2026-08-06",
+      "context": "Start date"
+    },
+    {
+      "cell": "UNIS.CO Email & Ticketing!E14",
+      "date": "2026-09-23",
+      "sourceToken": "2026-09-23",
+      "value": "2026-09-23",
+      "context": "Start date"
+    },
+    {
+      "cell": "UNIS.CO Email & Ticketing!E15",
+      "date": "2026-09-28",
+      "sourceToken": "2026-09-28",
+      "value": "2026-09-28",
+      "context": "Start date"
+    },
+    {
+      "cell": "UNIS.CO Email & Ticketing!E16",
+      "date": "2026-10-15",
+      "sourceToken": "2026-10-15",
+      "value": "2026-10-15",
+      "context": "Start date"
+    },
+    {
+      "cell": "UNIS.CO Email & Ticketing!N16",
+      "date": "2026-10-19",
+      "sourceToken": "19-Oct-2026",
+      "value": "Re: Unis.co Account Migration Phase II thread, updated through 19-Oct-2026 PST.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "UNIS.CO Email & Ticketing!E17",
+      "date": "2026-10-13",
+      "sourceToken": "2026-10-13",
+      "value": "2026-10-13",
+      "context": "Start date"
+    },
+    {
+      "cell": "UNIS.CO Email & Ticketing!N17",
+      "date": "2026-10-20",
+      "sourceToken": "20-Oct-2026",
+      "value": "Re: Teams Meeting Invites to External Customers thread, updated through 20-Oct-2026 PST.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!E2",
+      "date": "2026-09-02",
+      "sourceToken": "2026-09-02",
+      "value": "2026-09-02",
+      "context": "Start date"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!I2",
+      "date": "2026-10-30",
+      "sourceToken": "30-Oct-2026",
+      "value": "TSP reviewed the eHub analysis and advised Kennedy and Katie on 30-Oct-2026 that it would not move forward at this time. TSP may reconnect if future needs become a better fit. Vesync validation and pilot approval remain pending. Jody advised that Jeff Davidson has taken over the eHub sales and partnership relationship and leads the weekly meetings. Jody remains involved for implementation support. Stacy confirmed that Robert should continue handling IT-related matters, join eHub calls when invited, and receive updates shared through Jody and Stacy.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!N2",
+      "date": "2026-10-09",
+      "sourceToken": "09-Oct-2026",
+      "value": "eHub/TSP Introductory Call email thread: TSP declined on 30-Oct-2026 after reviewing the analysis. Stacy Nguyen chat, 30-Oct-2026 PST: Jeff Davidson owns sales and partnership; Robert remains responsible for IT matters; Jody supports implementation and information flow. Previous source: Vesync Carrier Orchestration Report received 09-Oct-2026.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!N2",
+      "date": "2026-10-30",
+      "sourceToken": "30-Oct-2026",
+      "value": "eHub/TSP Introductory Call email thread: TSP declined on 30-Oct-2026 after reviewing the analysis. Stacy Nguyen chat, 30-Oct-2026 PST: Jeff Davidson owns sales and partnership; Robert remains responsible for IT matters; Jody supports implementation and information flow. Previous source: Vesync Carrier Orchestration Report received 09-Oct-2026.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!E3",
+      "date": "2026-10-08",
+      "sourceToken": "2026-10-08",
+      "value": "2026-10-08",
+      "context": "Start date"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!F3",
+      "date": "2026-10-30",
+      "sourceToken": "2026-10-30",
+      "value": "2026-10-30",
+      "context": "Delivery estimate"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!I3",
+      "date": "2026-10-30",
+      "sourceToken": "30-Oct-2026",
+      "value": "TSP confirmed on 30-Oct-2026 that it reviewed the analysis internally and decided not to move forward at this time. TSP thanked eHub for the analysis and solution review and indicated it may reconnect if future needs are a better fit. No pilot, commercial commitment, or savings realization will proceed under the current opportunity.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!M3",
+      "date": "2026-10-30",
+      "sourceToken": "30-Oct-2026",
+      "value": "Close the TSP business-case workstream as of 30-Oct-2026. Do not report the modeled 21% savings as committed or realized benefits.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!N3",
+      "date": "2026-10-30",
+      "sourceToken": "30-Oct-2026",
+      "value": "eHub/TSP Introductory Call email thread: TSP declined to move forward on 30-Oct-2026 after internal review.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!E4",
+      "date": "2026-10-08",
+      "sourceToken": "2026-10-08",
+      "value": "2026-10-08",
+      "context": "Start date"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!F4",
+      "date": "2026-10-30",
+      "sourceToken": "2026-10-30",
+      "value": "2026-10-30",
+      "context": "Delivery estimate"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!I4",
+      "date": "2026-10-30",
+      "sourceToken": "30-Oct-2026",
+      "value": "The workflow requirement was discussed but not demonstrated. TSP\u2019s 30-Oct-2026 decision not to proceed removes the current need for an end-to-end demonstration or user acceptance test.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!N4",
+      "date": "2026-10-30",
+      "sourceToken": "30-Oct-2026",
+      "value": "eHub/TSP Introductory Call email thread; TSP decision dated 30-Oct-2026.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!E5",
+      "date": "2026-10-08",
+      "sourceToken": "2026-10-08",
+      "value": "2026-10-08",
+      "context": "Start date"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!F5",
+      "date": "2026-10-30",
+      "sourceToken": "2026-10-30",
+      "value": "2026-10-30",
+      "context": "Delivery estimate"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!I5",
+      "date": "2026-10-30",
+      "sourceToken": "30-Oct-2026",
+      "value": "USPS and UPS funding options were discussed, but TSP did not select an account, payment, credit, invoicing, or reconciliation model. The customer declined to proceed on 30-Oct-2026.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!N5",
+      "date": "2026-10-30",
+      "sourceToken": "30-Oct-2026",
+      "value": "eHub/TSP Introductory Call email thread; TSP decision dated 30-Oct-2026.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!E6",
+      "date": "2026-10-08",
+      "sourceToken": "2026-10-08",
+      "value": "2026-10-08",
+      "context": "Start date"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!F6",
+      "date": "2026-10-30",
+      "sourceToken": "2026-10-30",
+      "value": "2026-10-30",
+      "context": "Delivery estimate"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!I6",
+      "date": "2026-10-30",
+      "sourceToken": "30-Oct-2026",
+      "value": "Claims support and declared-value capabilities were discussed, but coverage terms and procedures were not finalized. TSP declined to proceed on 30-Oct-2026, so no high-value shipment pilot will occur.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!N6",
+      "date": "2026-10-30",
+      "sourceToken": "30-Oct-2026",
+      "value": "eHub/TSP Introductory Call email thread; TSP decision dated 30-Oct-2026.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!E7",
+      "date": "2026-10-08",
+      "sourceToken": "2026-10-08",
+      "value": "2026-10-08",
+      "context": "Start date"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!F7",
+      "date": "2026-10-30",
+      "sourceToken": "2026-10-30",
+      "value": "2026-10-30",
+      "context": "Delivery estimate"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!I7",
+      "date": "2026-10-30",
+      "sourceToken": "30-Oct-2026",
+      "value": "eHub demonstrated analytics, but TSP users were not provisioned and KPI definitions were not approved. TSP declined to proceed on 30-Oct-2026.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!N7",
+      "date": "2026-10-30",
+      "sourceToken": "30-Oct-2026",
+      "value": "eHub/TSP Introductory Call email thread; TSP decision dated 30-Oct-2026.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!E8",
+      "date": "2026-10-08",
+      "sourceToken": "2026-10-08",
+      "value": "2026-10-08",
+      "context": "Start date"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!F8",
+      "date": "2026-10-30",
+      "sourceToken": "2026-10-30",
+      "value": "2026-10-30",
+      "context": "Delivery estimate"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!I8",
+      "date": "2026-10-30",
+      "sourceToken": "30-Oct-2026",
+      "value": "Adjustment monitoring was demonstrated, but TSP did not establish a baseline, threshold, review cadence, dispute workflow, scale validation, or corrective-action process. The customer declined to proceed on 30-Oct-2026.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!N8",
+      "date": "2026-10-30",
+      "sourceToken": "30-Oct-2026",
+      "value": "eHub/TSP Introductory Call email thread; TSP decision dated 30-Oct-2026.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!E9",
+      "date": "2026-10-08",
+      "sourceToken": "2026-10-08",
+      "value": "2026-10-08",
+      "context": "Start date"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!F9",
+      "date": "2026-10-30",
+      "sourceToken": "2026-10-30",
+      "value": "2026-10-30",
+      "context": "Delivery estimate"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!I9",
+      "date": "2026-10-30",
+      "sourceToken": "30-Oct-2026",
+      "value": "Potential FedEx and other account reporting was discussed, but the platform, owner, connector, credentials, history, security, and reconciliation requirements were not confirmed. TSP declined to proceed on 30-Oct-2026.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!N9",
+      "date": "2026-10-30",
+      "sourceToken": "30-Oct-2026",
+      "value": "eHub/TSP Introductory Call email thread; TSP decision dated 30-Oct-2026.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!E10",
+      "date": "2026-10-09",
+      "sourceToken": "2026-10-09",
+      "value": "2026-10-09",
+      "context": "Start date"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!I10",
+      "date": "2026-09-18",
+      "sourceToken": "18-Sep-2026",
+      "value": "eHub priced all 35,080 shipments in the 3-Aug to 18-Sep-2026 dataset and reported no rows removed during cleaning. Current spend was $300,891.08 and proposed spend was $253,333.73, for $47,557.35 sample savings or 15.8%. Annualized savings were projected at $346,489 using 255 business days. The proposed mix routes 20,010 shipments or 57.0% to UniUni, 5,997 or 17.1% to USPS services, 6,776 or 19.3% to UPS services, and 2,297 or 6.5% remain on FedEx. Average transit is estimated to increase by 0.9 days.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!N10",
+      "date": "2026-09-18",
+      "sourceToken": "18-Sep-2026",
+      "value": "Vesync Carrier Orchestration Report and detailed USPS/UPS/UniUni workbook received 9-Oct-2026 PST. Analysis period: 3-Aug to 18-Sep-2026; 35,080 shipments.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!N10",
+      "date": "2026-10-09",
+      "sourceToken": "9-Oct-2026",
+      "value": "Vesync Carrier Orchestration Report and detailed USPS/UPS/UniUni workbook received 9-Oct-2026 PST. Analysis period: 3-Aug to 18-Sep-2026; 35,080 shipments.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!E11",
+      "date": "2026-10-30",
+      "sourceToken": "2026-10-30",
+      "value": "2026-10-30",
+      "context": "Start date"
+    },
+    {
+      "cell": "UNIS ITEM- eHub integration!N11",
+      "date": "2026-10-30",
+      "sourceToken": "30-Oct-2026",
+      "value": "Stacy Nguyen chat screenshots, 30-Oct-2026 PST; Jody ownership update relayed to Robert.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Samba-Sharepoint Migration!E2",
+      "date": "2026-11-18",
+      "sourceToken": "2026-11-18",
+      "value": "2026-11-18",
+      "context": "Start date"
+    },
+    {
+      "cell": "Samba-Sharepoint Migration!F2",
+      "date": "2026-11-30",
+      "sourceToken": "2026-11-30",
+      "value": "Department validation from 2026-11-23; phased cutover from 2026-11-30",
+      "context": "Delivery estimate"
+    },
+    {
+      "cell": "Samba-Sharepoint Migration!E3",
+      "date": "2026-11-19",
+      "sourceToken": "2026-11-19",
+      "value": "2026-11-19",
+      "context": "Start date"
+    },
+    {
+      "cell": "Samba-Sharepoint Migration!F3",
+      "date": "2026-11-20",
+      "sourceToken": "2026-11-20",
+      "value": "Validation requested 2026-11-20; closure pending confirmation",
+      "context": "Delivery estimate"
+    },
+    {
+      "cell": "Samba-Sharepoint Migration!N3",
+      "date": "2026-11-19",
+      "sourceToken": "2026-11-19",
+      "value": "Contracts & Rates update 2026-11-19 to 2026-11-20; source folder 6.68 GB; parent Back Office folder 1.04 TB.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Samba-Sharepoint Migration!N3",
+      "date": "2026-11-20",
+      "sourceToken": "2026-11-20",
+      "value": "Contracts & Rates update 2026-11-19 to 2026-11-20; source folder 6.68 GB; parent Back Office folder 1.04 TB.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Samba-Sharepoint Migration!E4",
+      "date": "2026-11-20",
+      "sourceToken": "2026-11-20",
+      "value": "2026-11-20",
+      "context": "Start date"
+    },
+    {
+      "cell": "Samba-Sharepoint Migration!N4",
+      "date": "2026-11-20",
+      "sourceToken": "2026-11-20",
+      "value": "Stacy and Samuel email update dated 2026-11-20.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Samba-Sharepoint Migration!F5",
+      "date": "2026-12-04",
+      "sourceToken": "2026-12-04",
+      "value": "Before the 2026-12-04 payroll cycle; exact cutover TBD",
+      "context": "Delivery estimate"
+    },
+    {
+      "cell": "Samba-Sharepoint Migration!M5",
+      "date": "2026-12-04",
+      "sourceToken": "2026-12-04",
+      "value": "Treat the 2026-12-04 payroll cycle as the schedule constraint. Do not cut over until access, validation, rollback, and user communication are confirmed.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Samba-Sharepoint Migration!E6",
+      "date": "2026-11-20",
+      "sourceToken": "2026-11-20",
+      "value": "2026-11-20",
+      "context": "Start date"
+    },
+    {
+      "cell": "Samba-Sharepoint Migration!N6",
+      "date": "2026-11-20",
+      "sourceToken": "2026-11-20",
+      "value": "Stacy, Jade, Laith, and Robert email thread dated 2026-11-20 to 2026-11-23.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Samba-Sharepoint Migration!E7",
+      "date": "2026-11-18",
+      "sourceToken": "2026-11-18",
+      "value": "2026-11-18",
+      "context": "Start date"
+    },
+    {
+      "cell": "Samba-Sharepoint Migration!E8",
+      "date": "2026-11-19",
+      "sourceToken": "2026-11-19",
+      "value": "2026-11-19",
+      "context": "Start date"
+    },
+    {
+      "cell": "Samba-Sharepoint Migration!N8",
+      "date": "2026-11-18",
+      "sourceToken": "2026-11-18",
+      "value": "Samba migration key-takeaways thread, updated 2026-11-18 to 2026-11-23.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Samba-Sharepoint Migration!E9",
+      "date": "2026-11-19",
+      "sourceToken": "2026-11-19",
+      "value": "2026-11-19",
+      "context": "Start date"
+    },
+    {
+      "cell": "Samba-Sharepoint Migration!N9",
+      "date": "2026-11-19",
+      "sourceToken": "2026-11-19",
+      "value": "Cubework priority-folder update in Samba migration email dated 2026-11-19.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Samba-Sharepoint Migration!E10",
+      "date": "2026-11-18",
+      "sourceToken": "2026-11-18",
+      "value": "2026-11-18",
+      "context": "Start date"
+    },
+    {
+      "cell": "Samba-Sharepoint Migration!E11",
+      "date": "2026-11-18",
+      "sourceToken": "2026-11-18",
+      "value": "2026-11-18",
+      "context": "Start date"
+    },
+    {
+      "cell": "Samba-Sharepoint Migration!N11",
+      "date": "2026-11-18",
+      "sourceToken": "2026-11-18",
+      "value": "Technical findings in Samba migration key-takeaways thread updated 2026-11-18.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Samba-Sharepoint Migration!E12",
+      "date": "2026-11-30",
+      "sourceToken": "2026-11-30",
+      "value": "2026-11-30",
+      "context": "Start date"
+    },
+    {
+      "cell": "Samba-Sharepoint Migration!N12",
+      "date": "2026-11-30",
+      "sourceToken": "2026-11-30",
+      "value": "Proposed phased-cutover plan from 2026-11-30 onward with three-business-day monitoring per department.",
+      "context": "Narrative / evidence"
+    },
+    {
+      "cell": "Samba-Sharepoint Migration!E13",
+      "date": "2026-11-18",
+      "sourceToken": "2026-11-18",
+      "value": "2026-11-18",
+      "context": "Start date"
+    }
+  ],
+  "dateNote": "Literal date inventory; historical starts/evidence and future delivery targets are expected and are not automatically discrepancies."
+}
